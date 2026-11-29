@@ -1,0 +1,89 @@
+<div id="dcn-content-wrapper" style="overflow: hidden;font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;"><!-- profile_section: bio -->
+    <p>I have obtained my diploma in Mathematics from RWTH Aachen, Nordrhein-Westfalen (1990).</p>
+    <p>I got promoted at Universität Trier, Rheinland-Pfalz, DE as scientic assistant (1990-2000), Habilitation Angewandte Mathematik (1994-1999) and Dr. rer. nat. (1990-1994).</p>
+    <p>From 2000 to 2003 I have worked at Technische Universität Darmstadt and 2003 I have joined Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Bavaria – Germany.</p>
+    <p>Since 2013 I am Academic Director at FAU.</p>
+    <p>As Akad. Dir. at <a href="https://dcn.nat.fau.eu/" target="_blank">FAU DCN-AvH</a>, the Chair for Dynamics, Control, Machine Learning and Numerics – Alexander von Humboldt Professorship at Friedrich-Alexander-Universität Erlangen-Nürnberg my research interests are Optimal boundary control of hyperbolic systems, boundary feedback stabilization, Optimal Control, Optimization, Uncertainty.</p>
+
+    <div id="researcher-research"></div><!-- profile_section: research -->
+    &nbsp;
+    <h3 style="color: #04316A; font-weight: 700; letter-spacing: 0.02rem;">Research interests</h3>
+    <p>As Akad. Dir. at <a href="https://dcn.nat.fau.eu/" target="_blank">FAU DCN-AvH</a>, the Chair for Dynamics, Control, Machine Learning and Numerics – Alexander von Humboldt Professorship at FAU Erlangen-Nürnberg my research interests are <br></p>
+    <p>• Optimal boundary control of hyperbolic systems, <br></p>
+    <p>• Boundary feedback stabilization, <br></p>
+    <p>• Optimal Control, <br></p>
+    <p>• Optimization, <br></p>
+    <p>• Uncertainty <br></p>
+
+    <div id="researcher-awards"></div><!-- profile_section: awards -->
+    &nbsp;
+    <h3 style="color: #04316A; font-weight: 700; letter-spacing: 0.02rem;">Fellowships and Awards</h3>
+    <p>• <a target="_blank" href="https://cris.fau.de/awards/240785503/">Förderpreis für den wissenschaftlichen Nachwuchs der Universität Trier</a> (1995) Universität Trier<br></p>
+    <p>• <a target="_blank" href="https://cris.fau.de/awards/313085190/">Springorum-Denkmünze</a> (1990) Förderverein der RWTH Aachen<br></p>
+
+</div>
+
+<style>
+html, body {
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.section-bio-container{
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+
+.section-bio-container a, p a { color: #05316A; text-decoration: underline; margin: 0; font-weight: 600; }
+.section-bio-container a:hover, p a:hover { text-decoration: underline; }
+
+</style>
+<script>
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  var frameId = params.get("frameId");
+
+  function sendHeight() {
+    var wrapper = document.getElementById("dcn-content-wrapper");
+    // Measure the exact height of the content wrapper + body margins
+    var height = wrapper 
+      ? Math.ceil(wrapper.getBoundingClientRect().height) 
+      : Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+
+    if (height > 0) {
+      window.parent.postMessage({ 
+        type: "dcn-resize", 
+        frameId: frameId, 
+        height: height 
+      }, "*");
+    }
+  }
+
+  // Fire at every stage of rendering so nothing gets cropped
+  window.addEventListener("DOMContentLoaded", sendHeight);
+  window.addEventListener("load", sendHeight);
+  window.addEventListener("resize", sendHeight);
+  
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(sendHeight);
+  }
+
+  // Fallback timers for slow network/font rendering
+  setTimeout(sendHeight, 150);
+  setTimeout(sendHeight, 600);
+
+  if (typeof ResizeObserver !== "undefined") {
+    var target = document.getElementById("dcn-content-wrapper") || document.body;
+    new ResizeObserver(sendHeight).observe(target);
+  }
+})();
+</script>
