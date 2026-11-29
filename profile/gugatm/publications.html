@@ -1,1 +1,472 @@
+<style>
+.researcher-publications-container {
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+.researcher-publications-container .header-row { margin-bottom: 12px; }
+.researcher-publications-container h2.pub-header { font-size: 1.5rem; margin: 0 0 10px 0; color: var(--dcn-blue); font-weight: 700; }
+.researcher-publications-container #pubSearchBox {
+  padding: 10px 14px;
+  width: 100%;
+  max-width: 680px;
+  margin-bottom: 14px;
+  font-size: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.researcher-publications-container #pubSearchBox:focus {
+  border-color: var(--dcn-blue);
+  box-shadow: 0 0 0 3px rgba(5, 49, 106, 0.15);
+}
+.researcher-publications-container .year-nav { margin: 1rem 0; font-size: 0.95rem; line-height: 1.8; }
+.researcher-publications-container .year-nav a { color: var(--dcn-blue); text-decoration: none; margin: 0 0.25rem; font-weight: 600; }
+.researcher-publications-container .year-nav a:hover { text-decoration: underline; color: var(--dcn-accent); }
+.researcher-publications-container hr { border: 0; border-top: 1px solid var(--dcn-border); margin: 1.5rem 0; }
+.researcher-publications-container .year-heading {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--dcn-blue);
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid var(--dcn-border);
+}
+.researcher-publications-container ul.year-list { list-style: none; padding-left: 0; margin: 0 0 1.5rem 0; }
+.researcher-publications-container .pubItem {
+  margin-bottom: 0.75rem;
+  background: #f8fafc;
+  padding: 0.85rem 1.1rem;
+  border-radius: 6px;
+  border-left: 3px solid #cbd5e1;
+  transition: border-color 0.2s, background 0.2s;
+}
+.researcher-publications-container .pubItem:hover { background: #f1f5f9; border-left-color: var(--dcn-blue); }
+.researcher-publications-container .title-link,
+.researcher-publications-container .pubItem i a { color: var(--dcn-blue); text-decoration: none; font-weight: 600; }
+.researcher-publications-container .title-link:hover,
+.researcher-publications-container .pubItem i a:hover { text-decoration: underline; color: var(--dcn-accent); }
+.researcher-publications-container .pubItem a { color: var(--dcn-blue); }
+.researcher-publications-container .back-top { display: inline-block; margin-top: 6px; font-size: 0.85rem; color: var(--dcn-subtext); text-decoration: none; }
+.researcher-publications-container .back-top:hover { text-decoration: underline; color: var(--dcn-blue); }
+.researcher-publications-container .pubItem.hidden { display: none !important; }
+.researcher-publications-container footer.pub-footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--dcn-border);
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+.researcher-publications-container footer.pub-footer a { color: var(--dcn-subtext); }
+</style>
 
+<div class="researcher-publications-container" id="pubTop">
+  <div class="header-row">
+    <h2 class="pub-header" id="pub-header">Publications (<span id="pub-count">139</span>)</h2>
+    <input id="pubSearchBox" type="text" placeholder="Search publications... (author, title, year, journal)" />
+  </div>
+
+  <div class="year-nav">Jump to year: <a class="year-link" href="#year-2026">2026</a> • <a class="year-link" href="#year-2025">2025</a> • <a class="year-link" href="#year-2024">2024</a> • <a class="year-link" href="#year-2023">2023</a> • <a class="year-link" href="#year-2022">2022</a> • <a class="year-link" href="#year-2021">2021</a> • <a class="year-link" href="#year-2020">2020</a> • <a class="year-link" href="#year-2019">2019</a> • <a class="year-link" href="#year-2018">2018</a> • <a class="year-link" href="#year-2017">2017</a> • <a class="year-link" href="#year-2016">2016</a> • <a class="year-link" href="#year-2015">2015</a> • <a class="year-link" href="#year-2014">2014</a> • <a class="year-link" href="#year-2013">2013</a> • <a class="year-link" href="#year-2012">2012</a> • <a class="year-link" href="#year-2011">2011</a> • <a class="year-link" href="#year-2010">2010</a> • <a class="year-link" href="#year-2009">2009</a> • <a class="year-link" href="#year-2008">2008</a> • <a class="year-link" href="#year-2007">2007</a> • <a class="year-link" href="#year-2006">2006</a> • <a class="year-link" href="#year-2005">2005</a> • <a class="year-link" href="#year-2004">2004</a> • <a class="year-link" href="#year-2003">2003</a> • <a class="year-link" href="#year-2002">2002</a> • <a class="year-link" href="#year-2001">2001</a> • <a class="year-link" href="#year-2000">2000</a> • <a class="year-link" href="#year-1999">1999</a> • <a class="year-link" href="#year-1998">1998</a> • <a class="year-link" href="#year-1997">1997</a> • <a class="year-link" href="#year-1996">1996</a></div>
+  <hr/>
+
+  <span id="year-2026" class="year-heading">2026</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2026). <i><a class="title-link" href="https://doi.org/10.1016/j.sysconle.2026.106491" target="_blank" rel="noopener">Optimal control of neural differential equations: The turnpike property</a></i>.  Systems & Control Letters, 215. <a href="https://doi.org/10.1016/j.sysconle.2026.106491" target="_blank" rel="noopener">https://doi.org/10.1016/j.sysconle.2026.106491</a></li>
+    <li class="pubItem">Schuster, M., Strauch, E., Wilka, H., Lang, J., & Gugat, M. (2026). <i><a class="title-link" href="https://doi.org/10.1007/s11081-026-10123-3" target="_blank" rel="noopener">Probabilistic robustness for compressor controls in transient pipeline networks</a></i>.  Optimization and Engineering. <a href="https://doi.org/10.1007/s11081-026-10123-3" target="_blank" rel="noopener">https://doi.org/10.1007/s11081-026-10123-3</a></li>
+    <li class="pubItem">Gugat, M. (2026). <i><a class="title-link" href="https://doi.org/10.1016/j.jmaa.2025.130078" target="_blank" rel="noopener">Synchronization of velocities in pipeline flow of blended gas</a></i>.  Journal of Mathematical Analysis and Applications, 556. <a href="https://doi.org/10.1016/j.jmaa.2025.130078" target="_blank" rel="noopener">https://doi.org/10.1016/j.jmaa.2025.130078</a></li>
+    <li class="pubItem">Gugat, M. & Sokołowski, J. (2026). <i><a class="title-link" href="https://doi.org/10.3934/eect.2026096" target="_blank" rel="noopener">TURNPIKE CONTROL AND STATIC FINITE-PARAMETER SHAPE DESIGN FOR LINEAR ELASTODYNAMICS: A CONDITIONAL ANALYTICAL FRAMEWORK</a></i>.  Evolution Equations and Control Theory, 26, 66–95. <a href="https://doi.org/10.3934/eect.2026096" target="_blank" rel="noopener">https://doi.org/10.3934/eect.2026096</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2025" class="year-heading">2025</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2025). <i><a class="title-link" href="https://doi.org/10.1137/24M1648570" target="_blank" rel="noopener">Boundary stabilization of quasi-linear hyperbolic systems with varying time delay</a></i>.  SIAM Journal on Control and Optimization, 63, 452–471. <a href="https://doi.org/10.1137/24M1648570" target="_blank" rel="noopener">https://doi.org/10.1137/24M1648570</a></li>
+    <li class="pubItem">Gugat, M. (2025). <i><a class="title-link" href="https://doi.org/10.1007/s00028-024-01030-0" target="_blank" rel="noopener">Stabilization of a cyclic network of strings by nodal control</a></i>.  Journal of Evolution Equations, 25. <a href="https://doi.org/10.1007/s00028-024-01030-0" target="_blank" rel="noopener">https://doi.org/10.1007/s00028-024-01030-0</a></li>
+    <li class="pubItem">Gugat, M. (2025). <i><a class="title-link" href="https://doi.org/10.1109/MMAR65820.2025.11151091" target="_blank" rel="noopener">The Exponential Turnpike Property for Neural Differential Equations</a></i>.  2025 29th International Conference on Methods and Models in Automation and Robotics (MMAR) (pp. 142–147). <a href="https://doi.org/10.1109/MMAR65820.2025.11151091" target="_blank" rel="noopener">https://doi.org/10.1109/MMAR65820.2025.11151091</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2024" class="year-heading">2024</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. & Giesselmann, J. (2024). <i><a class="title-link" href="https://doi.org/10.1137/23M1563840" target="_blank" rel="noopener">An Observer for Pipeline Flow with Hydrogen Blending in Gas Networks: Exponential Synchronization</a></i>.  SIAM Journal on Control and Optimization, 62, 2273–2296. <a href="https://doi.org/10.1137/23M1563840" target="_blank" rel="noopener">https://doi.org/10.1137/23M1563840</a></li>
+    <li class="pubItem">Gugat, M., Wang, Z., & Xu, H. (2024). <i><a class="title-link" href="https://doi.org/10.1080/00036811.2024.2432529" target="_blank" rel="noopener">Constrained exact boundary controllability of a quasilinear model for pipeline gas flow</a></i>.  Applicable Analysis. <a href="https://doi.org/10.1080/00036811.2024.2432529" target="_blank" rel="noopener">https://doi.org/10.1080/00036811.2024.2432529</a></li>
+    <li class="pubItem">Gugat, M., Sokolowski, J., Sokolowski, J., & Qian, M. (2024). <i><a class="title-link" href="https://doi.org/10.1007/s12220-024-01712-8" target="_blank" rel="noopener">Network Design and Control: Shape and Topology Optimization for the Turnpike Property for the Wave Equation</a></i>.  Journal of Geometric Analysis, 34. <a href="https://doi.org/10.1007/s12220-024-01712-8" target="_blank" rel="noopener">https://doi.org/10.1007/s12220-024-01712-8</a></li>
+    <li class="pubItem">Gugat, M. (2024). <i><a class="title-link" href="https://doi.org/10.2478/candc-2024-008" target="_blank" rel="noopener">New Lyapunov functions for systems with source terms</a></i>.  Control and Cybernetics, 53, 163–187. <a href="https://doi.org/10.2478/candc-2024-008" target="_blank" rel="noopener">https://doi.org/10.2478/candc-2024-008</a></li>
+    <li class="pubItem">Gugat, M., Giesselmann, J., & Kunkel, T. (2024). <i><a class="title-link" href="https://doi.org/10.4310/CMS.240918203214" target="_blank" rel="noopener">Observer-based data assimilation for barotropic gas transport using distributed measurements</a></i>.  Communications in Mathematical Sciences, 22, 2271–2309. <a href="https://doi.org/10.4310/CMS.240918203214" target="_blank" rel="noopener">https://doi.org/10.4310/CMS.240918203214</a></li>
+    <li class="pubItem">Schuster, M. & Gugat, M. (2024). <i><a class="title-link" href="https://doi.org/10.1080/02331934.2024.2373904" target="_blank" rel="noopener">Optimal Neumann control of the wave equation with L1-control cost: the finite-time turnpike property</a></i>.  Optimization. <a href="https://doi.org/10.1080/02331934.2024.2373904" target="_blank" rel="noopener">https://doi.org/10.1080/02331934.2024.2373904</a></li>
+    <li class="pubItem">Gugat, M., Giesselmann, J., & Kunkel, T. (2024). <i><a class="title-link" href="https://doi.org/10.1007/978-3-031-55264-9_31" target="_blank" rel="noopener">System State Estimation for Gas Flows Using Observers Based on Density Measurements</a></i>.  Hyperbolic Problems: Theory, Numerics, Applications. Volume II (pp. 359–369). <a href="https://doi.org/10.1007/978-3-031-55264-9_31" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-031-55264-9_31</a></li>
+    <li class="pubItem">Gugat, M. (2024). <i><a class="title-link" href="https://doi.org/10.3390/machines12100705" target="_blank" rel="noopener">The Finite-Time Turnpike Property in Machine Learning</a></i>.  MDPI Machines, 12. <a href="https://doi.org/10.3390/machines12100705" target="_blank" rel="noopener">https://doi.org/10.3390/machines12100705</a></li>
+    <li class="pubItem">Gugat, M., Schuster, M., & Sokolowski, J. (2024). <i><a class="title-link" href="https://doi.org/10.2140/memocs.2024.12.507" target="_blank" rel="noopener">The location problem for compressor stations in pipeline networks</a></i>.  Mathematics and Mechanics of Complex Systems, 12, 507–546. <a href="https://doi.org/10.2140/memocs.2024.12.507" target="_blank" rel="noopener">https://doi.org/10.2140/memocs.2024.12.507</a></li>
+    <li class="pubItem">Gugat, M., Herty, M., Segala, C., & Liu, J. (2024). <i><a class="title-link" href="https://doi.org/10.1002/oca.3172" target="_blank" rel="noopener">The turnpike property for high-dimensional interacting agent systems in discrete time</a></i>.  Optimal Control Applications & Methods. <a href="https://doi.org/10.1002/oca.3172" target="_blank" rel="noopener">https://doi.org/10.1002/oca.3172</a></li>
+    <li class="pubItem">Gugat, M., Herty, M., & Segala, C. (2024). <i><a class="title-link" href="https://doi.org/10.1017/S0956792524000044" target="_blank" rel="noopener">The turnpike property for mean-field optimal control problems</a></i>.  European Journal of Applied Mathematics, 1–15. <a href="https://doi.org/10.1017/S0956792524000044" target="_blank" rel="noopener">https://doi.org/10.1017/S0956792524000044</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2023" class="year-heading">2023</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M., Schuster, M., & Steffensen, S. (2023). <i><a class="title-link" href="https://doi.org/10.23952/cot.2023.11" target="_blank" rel="noopener">A Dynamic Multilevel Model of the European Gas Market</a></i>.  Communications in Optimization Theory, 11, 1–26. <a href="https://doi.org/10.23952/cot.2023.11" target="_blank" rel="noopener">https://doi.org/10.23952/cot.2023.11</a></li>
+    <li class="pubItem">Gugat, M. & Sokolowski, J. (2023). <i><a class="title-link" href="https://doi.org/10.55630/serdica.2023.49.127-154" target="_blank" rel="noopener">An aspect of the turnpike property. Long time horizon behavior</a></i>.  Serdica Mathematical Journal, 49, 127–154. <a href="https://doi.org/10.55630/serdica.2023.49.127-154" target="_blank" rel="noopener">https://doi.org/10.55630/serdica.2023.49.127-154</a></li>
+    <li class="pubItem">Gugat, M., Henrion, R., & Heitsch, H. (2023). <i><a class="title-link" href="https://www.heldermann.de/JCA/JCA30/JCA303/jca30047.htm" target="_blank" rel="noopener">A Turnpike Property for Optimal Control Problems with Dynamic Probabilistic Constraints</a></i>.  Journal of Convex Analysis, 30, 1025–1052.</li>
+    <li class="pubItem">Gugat, M., Habermann, J., Hintermüller, M., & Huber, O. (2023). <i><a class="title-link" href="https://doi.org/10.1017/S0956792522000389" target="_blank" rel="noopener">Constrained exact boundary controllability of a semilinear model for pipeline gas flow</a></i>.  European Journal of Applied Mathematics, 1–22. <a href="https://doi.org/10.1017/S0956792522000389" target="_blank" rel="noopener">https://doi.org/10.1017/S0956792522000389</a></li>
+    <li class="pubItem">Gugat, M., Huang, X., & Wang, Z. (2023). <i><a class="title-link" href="https://doi.org/10.2478/candc-2023-0033" target="_blank" rel="noopener">Limits of stabilization of a networked hyperbolic system with a circle</a></i>.  Control and Cybernetics, 52, 79–121. <a href="https://doi.org/10.2478/candc-2023-0033" target="_blank" rel="noopener">https://doi.org/10.2478/candc-2023-0033</a></li>
+    <li class="pubItem">Gugat, M. & Lazar, M. (2023). <i><a class="title-link" href="https://doi.org/10.34768/amcs-2023-0031" target="_blank" rel="noopener">Optimal Control Problems without Terminal Constraints: The Turnpike Property with Interior Decay</a></i>.  International Journal of Applied Mathematics and Computer Science, 33, 429–438. <a href="https://doi.org/10.34768/amcs-2023-0031" target="_blank" rel="noopener">https://doi.org/10.34768/amcs-2023-0031</a></li>
+    <li class="pubItem">Gugat, M., Qian, M., & Sokolowski, J. (2023). <i><a class="title-link" href="https://doi.org/10.1109/MMAR58394.2023.10242484" target="_blank" rel="noopener">Topological derivative method for control of wave equation on networks</a></i>.  2023 27th International Conference on Methods and Models in Automation and Robotics (pp. 320–325). <a href="https://doi.org/10.1109/MMAR58394.2023.10242484" target="_blank" rel="noopener">https://doi.org/10.1109/MMAR58394.2023.10242484</a></li>
+    <li class="pubItem">Gugat, M. & Lazar, M. (2023). <i><a class="title-link" href="https://doi.org/10.1016/j.automatica.2022.110844" target="_blank" rel="noopener">Turnpike properties for partially uncontrollable systems</a></i>.  Automatica, 149. <a href="https://doi.org/10.1016/j.automatica.2022.110844" target="_blank" rel="noopener">https://doi.org/10.1016/j.automatica.2022.110844</a></li>
+    <li class="pubItem">Gugat, M. & Herty, M. (2023). <i><a class="title-link" href="https://doi.org/10.1051/cocv/2023051" target="_blank" rel="noopener">Turnpike properties of optimal boundary control problems with random linear hyperbolic systems</a></i>.  Esaim-Control Optimisation and Calculus of Variations, 29. <a href="https://doi.org/10.1051/cocv/2023051" target="_blank" rel="noopener">https://doi.org/10.1051/cocv/2023051</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2022" class="year-heading">2022</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. & Herty, M. (2022). <i><a class="title-link" href="https://doi.org/10.1515/9783110695984-003" target="_blank" rel="noopener">Limits of stabilizability for a semilinear model for gas pipeline flow</a></i>.  Optimization and Control for Partial Differential Equations (pp. 59–71). <a href="https://doi.org/10.1515/9783110695984-003" target="_blank" rel="noopener">https://doi.org/10.1515/9783110695984-003</a></li>
+    <li class="pubItem">Schuster, M. & Gugat, M. (2022). <i><a class="title-link" href="https://doi.org/10.15495/EPub_UBT_00006809" target="_blank" rel="noopener">Max-p Optimal Boundary Control of Gas Flow</a></i>.  Extended Abstracts presented at the 25th International Symposium on Mathematical Theory of Networks and Systems MTNS 2022. <a href="https://doi.org/10.15495/EPub_UBT_00006809" target="_blank" rel="noopener">https://doi.org/10.15495/EPub_UBT_00006809</a></li>
+    <li class="pubItem">Gugat, M. & Herty, M. (2022). <i><a class="title-link" href="https://doi.org/10.1016/bs.hna.2021.12.002" target="_blank" rel="noopener">Modeling, control, and numerics of gas networks</a></i>.  Handbook of Numerical Analysis. <a href="https://doi.org/10.1016/bs.hna.2021.12.002" target="_blank" rel="noopener">https://doi.org/10.1016/bs.hna.2021.12.002</a></li>
+    <li class="pubItem">Gugat, M. & Sokolowski, J. (2022). <i><a class="title-link" href="http://yokohamapublishers.jp/online2/oppafa/vol7/p1699.html" target="_blank" rel="noopener">On problems of dynamic optimal nodal control for gas networks</a></i>.  Pure and Applied Functional Analysis, 5, 1699–1715.</li>
+    <li class="pubItem">Gugat, M. (2022). <i><a class="title-link" href="http://imar.ro/journals/Mathematical_Reports/Pdfs/2022/1-2/10.pdf" target="_blank" rel="noopener">Optimal boundary control of the wave equation: the finite-time turnpike phenomenon</a></i>.  Mathematical Reports, 24, 179–186.</li>
+    <li class="pubItem">Gugat, M., Zuazua, E., & Schuster, M. (2022). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Gugat%2C%20M.%2C%20Zuazua%2C%20E.%2C%20%26%20Schuster%2C%20M.%20Optimal%20Control%20for%20ODEs%20and%20PDEs%3A%20The%20Turnpike%20Phenomenon" target="_blank" rel="noopener">Optimal Control for ODEs and PDEs: The Turnpike Phenomenon</a></i>.  Extended Abstracts of the 65th Joint Conference on Automatic Control.</li>
+    <li class="pubItem">Gugat, M., Schuster, M., Lang, J., & Strauch, E. (2022). <i><a class="title-link" href="https://doi.org/10.1007/s11081-021-09619-x" target="_blank" rel="noopener">Probabilistic constrained optimization on flow networks</a></i>.  Optimization and Engineering, 23, 1–50. <a href="https://doi.org/10.1007/s11081-021-09619-x" target="_blank" rel="noopener">https://doi.org/10.1007/s11081-021-09619-x</a></li>
+    <li class="pubItem">Bambach, M., Gugat, M., Herty, M., & Thein, F. (2022). <i><a class="title-link" href="https://doi.org/10.1109/CDC51059.2022.9992941" target="_blank" rel="noopener">Stabilization of forming processes using multi-dimensional Hamilton-Jacobi equations</a></i>.  2022 IEEE 61ST CONFERENCE ON DECISION AND CONTROL (CDC) (pp. 7376–7381). <a href="https://doi.org/10.1109/CDC51059.2022.9992941" target="_blank" rel="noopener">https://doi.org/10.1109/CDC51059.2022.9992941</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2021" class="year-heading">2021</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. & Giesselmann, J. (2021). <i><a class="title-link" href="https://doi.org/10.1051/cocv/2021061" target="_blank" rel="noopener">Boundary feedback stabilization of a semilinear model for the flow in star-shaped gas networks</a></i>.  Esaim-Control Optimisation and Calculus of Variations, 27. <a href="https://doi.org/10.1051/cocv/2021061" target="_blank" rel="noopener">https://doi.org/10.1051/cocv/2021061</a></li>
+    <li class="pubItem">Gugat, M., Giesselmann, J., & Kunkel, T. (2021). <i><a class="title-link" href="https://doi.org/10.1093/imamci/dnab029" target="_blank" rel="noopener">Exponential synchronization of a nodal observer for a semilinear model for the flow in gas networks</a></i>.  IMA Journal of Mathematical Control and Information. <a href="https://doi.org/10.1093/imamci/dnab029" target="_blank" rel="noopener">https://doi.org/10.1093/imamci/dnab029</a></li>
+    <li class="pubItem">Gugat, M. & Weiland, S. (2021). <i><a class="title-link" href="https://doi.org/10.15421/1421O6" target="_blank" rel="noopener">Nodal Stabilization of the Flow in a Network with a Cycle</a></i>.  Journal of Optimization, Differential Equations and Their Applications. <a href="https://doi.org/10.15421/1421O6" target="_blank" rel="noopener">https://doi.org/10.15421/1421O6</a></li>
+    <li class="pubItem">Gugat, M. (2021). <i><a class="title-link" href="https://doi.org/10.1007/s00498-021-00280-4" target="_blank" rel="noopener">On the turnpike property with interior decay for optimal control problems</a></i>.  Mathematics of Control Signals and Systems. <a href="https://doi.org/10.1007/s00498-021-00280-4" target="_blank" rel="noopener">https://doi.org/10.1007/s00498-021-00280-4</a></li>
+    <li class="pubItem">Gugat, M., Schuster, M., & Zuazua, E. (2021). <i><a class="title-link" href="https://doi.org/10.1007/978-3-030-61742-4_2" target="_blank" rel="noopener">The Finite-Time Turnpike Phenomenon for Optimal Control Problems: Stabilization by Non-smooth Tracking Terms</a></i>.  Stabilization of Distributed Parameter Systems: Design Methods and Applications (pp. 17–41). <a href="https://doi.org/10.1007/978-3-030-61742-4_2" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-030-61742-4_2</a></li>
+    <li class="pubItem">Gugat, M., Zuazua Iriondo, E., & Schuster, M. (2021). <i><a class="title-link" href="https://doi.org/10.1007/978-3-030-61742-4" target="_blank" rel="noopener">The Finite-Time Turnpike Phenomenonfor Optimal Control Problems:Stabilization by Non-smooth TrackingTerms</a></i>.  Stabilization of Distributed Parameter Systems: Design Methods and Applications (pp. 17–41). <a href="https://doi.org/10.1007/978-3-030-61742-4" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-030-61742-4</a></li>
+    <li class="pubItem">Gugat, M., Krug, R., & Martin, A. (2021). <i><a class="title-link" href="https://doi.org/10.1007/s11081-021-09690-4" target="_blank" rel="noopener">Transient gas pipeline flow: analytical examples, numerical simulation and a comparison to the quasi-static approach</a></i>.  Optimization and Engineering. <a href="https://doi.org/10.1007/s11081-021-09690-4" target="_blank" rel="noopener">https://doi.org/10.1007/s11081-021-09690-4</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2020" class="year-heading">2020</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. & Herty, M. (2020). <i><a class="title-link" href="https://doi.org/10.1007/978-981-15-0928-5" target="_blank" rel="noopener">A New Model for Transient Flow in Gas Transportation Networks</a></i>.  Mathematical Modelling, Optimization, Analytic and Numerical Solutions (pp. 147–156). <a href="https://doi.org/10.1007/978-981-15-0928-5" target="_blank" rel="noopener">https://doi.org/10.1007/978-981-15-0928-5</a></li>
+    <li class="pubItem">Gugat, M., Hante, F. M., & Jin, L. (2020). <i><a class="title-link" href="https://doi.org/10.1515/auto-2020-0071" target="_blank" rel="noopener">Closed loop control of gas flow in a pipe: stability for a transient model</a></i>.  At-Automatisierungstechnik, 68, 1001–1010. <a href="https://doi.org/10.1515/auto-2020-0071" target="_blank" rel="noopener">https://doi.org/10.1515/auto-2020-0071</a></li>
+    <li class="pubItem">Gugat, M., Schultz, R., & Schuster, M. (2020). <i><a class="title-link" href="https://doi.org/10.3934/nhm.2020008" target="_blank" rel="noopener">CONVEXITY AND STARSHAPEDNESS OF FEASIBLE SETS IN STATIONARY FLOW NETWORKS</a></i>.  Networks and Heterogeneous Media, 15, 171–195. <a href="https://doi.org/10.3934/nhm.2020008" target="_blank" rel="noopener">https://doi.org/10.3934/nhm.2020008</a></li>
+    <li class="pubItem">Gugat, M., Mateos, M., & Troeltzsch, F. (2020). <i><a class="title-link" href="https://doi.org/10.1007/s10013-020-00382-7" target="_blank" rel="noopener">Exponential Stability for the Schlogl System by Pyragas Feedback</a></i>.  Vietnam Journal of Mathematics. <a href="https://doi.org/10.1007/s10013-020-00382-7" target="_blank" rel="noopener">https://doi.org/10.1007/s10013-020-00382-7</a></li>
+    <li class="pubItem">Adelhütte, D., Aßmann, D., Gonzàlez Grandòn, T., Gugat, M., Heitsch, H., Liers, F., Henrion, R., Nitsche, S., Schultz, R., Stingl, M., & Wintergerst, D. (2020). <i><a class="title-link" href="https://doi.org/10.1007/s10013-020-00434-y" target="_blank" rel="noopener">Joint model of probabilistic/robust (probust) constraints with application to gas network optimization</a></i>.  Vietnam Journal of Mathematics. <a href="https://doi.org/10.1007/s10013-020-00434-y" target="_blank" rel="noopener">https://doi.org/10.1007/s10013-020-00434-y</a></li>
+    <li class="pubItem">Gugat, M., Farshbaf-Shaker, M. H., Holger, H., & Henrion, R. (2020). <i><a class="title-link" href="https://doi.org/10.1137/19M1269944" target="_blank" rel="noopener">Optimal Neumann Boundary Control of a Vibrating String with Uncertain Initial Data and Probabilistic Terminal Constraints</a></i>.  SIAM Journal on Control and Optimization, 58, 2288–2311. <a href="https://doi.org/10.1137/19M1269944" target="_blank" rel="noopener">https://doi.org/10.1137/19M1269944</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2019" class="year-heading">2019</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2019). <i><a class="title-link" href="http://www.ybook.co.jp/online2/oppafa/vol4/p849.html" target="_blank" rel="noopener">A turnpike result for convex hyperbolic optimal boundary control problems</a></i>.  Pure and Applied Functional Analysis, 4, 849–866.</li>
+    <li class="pubItem">Gugat, M. (2019). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Gugat%2C%20M.%20Exact%20controllability%20of%20a%20string%20to%20rest%20with%20a%20moving%20boundary" target="_blank" rel="noopener">Exact controllability of a string to rest with a moving boundary</a></i>.  Control and Cybernetics, 48, 69–87.</li>
+    <li class="pubItem">Gugat, M. & Gerster, S. (2019). <i><a class="title-link" href="https://doi.org/10.1016/j.sysconle.2019.104494" target="_blank" rel="noopener">On the limits of stabilizability for networks of strings</a></i>.  Systems & Control Letters, 131. <a href="https://doi.org/10.1016/j.sysconle.2019.104494" target="_blank" rel="noopener">https://doi.org/10.1016/j.sysconle.2019.104494</a></li>
+    <li class="pubItem">Gugat, M. & Hante, F. (2019). <i><a class="title-link" href="https://doi.org/10.1137/17M1134470" target="_blank" rel="noopener">ON THE TURNPIKE PHENOMENON FOR OPTIMAL BOUNDARY CONTROL PROBLEMS WITH HYPERBOLIC SYSTEMS</a></i>.  SIAM Journal on Control and Optimization, 57, 264–289. <a href="https://doi.org/10.1137/17M1134470" target="_blank" rel="noopener">https://doi.org/10.1137/17M1134470</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2018" class="year-heading">2018</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. & Schultz, R. (2018). <i><a class="title-link" href="https://doi.org/10.1137/16M1090156" target="_blank" rel="noopener">Boundary Feedback Stabilization of the Isothermal Euler Equations with Uncertain Boundary Data</a></i>.  SIAM Journal on Control and Optimization, 56, 1491–1507. <a href="https://doi.org/10.1137/16M1090156" target="_blank" rel="noopener">https://doi.org/10.1137/16M1090156</a></li>
+    <li class="pubItem">Gugat, M., Rosier, L., & Perrolaz, V. (2018). <i><a class="title-link" href="https://doi.org/10.1007/s00028-018-0449-z" target="_blank" rel="noopener">Boundary stabilization of quasilinear hyperbolic systems of balance laws: exponential decay for small source terms</a></i>.  Journal of Evolution Equations. <a href="https://doi.org/10.1007/s00028-018-0449-z" target="_blank" rel="noopener">https://doi.org/10.1007/s00028-018-0449-z</a></li>
+    <li class="pubItem">Gugat, M. & Steffensen, S. (2018). <i><a class="title-link" href="https://doi.org/10.1051/cocv/2017082" target="_blank" rel="noopener">DYNAMIC BOUNDARY CONTROL GAMES WITH NETWORKS OF STRINGS</a></i>.  Esaim-Control Optimisation and Calculus of Variations, 24, 1789–1813. <a href="https://doi.org/10.1051/cocv/2017082" target="_blank" rel="noopener">https://doi.org/10.1051/cocv/2017082</a></li>
+    <li class="pubItem">Gugat, M., Leugering, G., Martin, A., Schmidt, M., Sirvent, M., & Wintergerst, D. (2018). <i><a class="title-link" href="https://doi.org/10.1007/s10589-017-9970-1" target="_blank" rel="noopener">MIP-based instantaneous control of mixed-integer PDE-constrained gas transport problems</a></i>.  Computational Optimization and Applications, 70, 267–294. <a href="https://doi.org/10.1007/s10589-017-9970-1" target="_blank" rel="noopener">https://doi.org/10.1007/s10589-017-9970-1</a></li>
+    <li class="pubItem">Gugat, M. & Schuster, M. (2018). <i><a class="title-link" href="https://doi.org/10.1155/2018/7984079" target="_blank" rel="noopener">Stationary Gas Networks with Compressor Control and Random Loads: Optimization with Probabilistic Constraints</a></i>.  Mathematical Problems in Engineering, 2018. <a href="https://doi.org/10.1155/2018/7984079" target="_blank" rel="noopener">https://doi.org/10.1155/2018/7984079</a></li>
+    <li class="pubItem">Gugat, M., Leugering, G., Martin, A., Schmidt, M., Sirvent, M., & Wintergerst, D. (2018). <i><a class="title-link" href="https://doi.org/10.1002/net.21812" target="_blank" rel="noopener">Towards Simulation Based Mixed-Integer Optimization with Differential Equations</a></i>.  Networks, 72, 60–83. <a href="https://doi.org/10.1002/net.21812" target="_blank" rel="noopener">https://doi.org/10.1002/net.21812</a></li>
+    <li class="pubItem">Gugat, M. & Wintergerst, D. (2018). <i><a class="title-link" href="https://doi.org/10.2478/amcs-2018-0025" target="_blank" rel="noopener">Transient flow in gas networks: Traveling waves</a></i>.  International Journal of Applied Mathematics and Computer Science, 28, 341–348. <a href="https://doi.org/10.2478/amcs-2018-0025" target="_blank" rel="noopener">https://doi.org/10.2478/amcs-2018-0025</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2017" class="year-heading">2017</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. & Hante, F. (2017). <i><a class="title-link" href="https://doi.org/10.1007/s00498-016-0183-4" target="_blank" rel="noopener">Lipschitz Continuity of the Value Function in Mixed-Integer Optimal Control Problems</a></i>.  Mathematics of Control Signals and Systems, 29. <a href="https://doi.org/10.1007/s00498-016-0183-4" target="_blank" rel="noopener">https://doi.org/10.1007/s00498-016-0183-4</a></li>
+    <li class="pubItem">Gugat, M., Leugering, G., & Wang, K. (2017). <i><a class="title-link" href="https://doi.org/10.3934/mcrf.2017015" target="_blank" rel="noopener">Neumann boundary feedback stabilization for a nonlinear wave equation: A strict H2-Lyapunov function</a></i>.  Mathematical Control and Related Fields, 7, 419 – 448. <a href="https://doi.org/10.3934/mcrf.2017015" target="_blank" rel="noopener">https://doi.org/10.3934/mcrf.2017015</a></li>
+    <li class="pubItem">Leugering, G., Gugat, M., & Wang, K. (2017). <i><a class="title-link" href="https://doi.org/10.3934/mcrf.2017015" target="_blank" rel="noopener">NEUMANN BOUNDARY FEEDBACK STABILIZATION FOR A NONLINEAR WAVE EQUATION: A STRICT H-2-LYAPUNOV FUNCTION</a></i>.  Mathematical Control and Related Fields, 7, 419–448. <a href="https://doi.org/10.3934/mcrf.2017015" target="_blank" rel="noopener">https://doi.org/10.3934/mcrf.2017015</a></li>
+    <li class="pubItem">Gugat, M. & Ulbrich, S. (2017). <i><a class="title-link" href="https://doi.org/10.1016/j.jmaa.2017.04.064" target="_blank" rel="noopener">The isothermal Euler equations for ideal gas with source term: Product solutions, flow reversal and no blow up</a></i>.  Journal of Mathematical Analysis and Applications, 454, 439–452. <a href="https://doi.org/10.1016/j.jmaa.2017.04.064" target="_blank" rel="noopener">https://doi.org/10.1016/j.jmaa.2017.04.064</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2016" class="year-heading">2016</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2016). <i><a class="title-link" href="https://doi.org/10.1155/2016/2743251" target="_blank" rel="noopener">Exact Boundary Controllability for Free Traffic Flow with Lipschitz Continuous State</a></i>.  Mathematical Problems in Engineering, 2016, 11. <a href="https://doi.org/10.1155/2016/2743251" target="_blank" rel="noopener">https://doi.org/10.1155/2016/2743251</a></li>
+    <li class="pubItem">Gugat, M. & Zuazua, E. (2016). <i><a class="title-link" href="https://doi.org/10.1002/oca.2238" target="_blank" rel="noopener">Exact penalization of terminal constraints for optimal control problems</a></i>.  Optimal Control Applications & Methods, 37. <a href="https://doi.org/10.1002/oca.2238" target="_blank" rel="noopener">https://doi.org/10.1002/oca.2238</a></li>
+    <li class="pubItem">Gugat, M., Wintergerst, D., & Schultz, R. (2016). <i><a class="title-link" href="https://doi.org/10.1007/s40314-016-0383-z" target="_blank" rel="noopener">Networks of pipelines for gas with nonconstant compressibility factor: stationary states</a></i>.  Computational and Applied Mathematics. <a href="https://doi.org/10.1007/s40314-016-0383-z" target="_blank" rel="noopener">https://doi.org/10.1007/s40314-016-0383-z</a></li>
+    <li class="pubItem">Gugat, M., Trelat, E., & Zuazua, E. (2016). <i><a class="title-link" href="https://doi.org/10.1016/j.sysconle.2016.02.001" target="_blank" rel="noopener">Optimal Neumann control for the 1D wave equation: Finite horizon, infinite horizon, boundary tracking terms and the turnpike property</a></i>.  Systems & Control Letters, 90, 61–70. <a href="https://doi.org/10.1016/j.sysconle.2016.02.001" target="_blank" rel="noopener">https://doi.org/10.1016/j.sysconle.2016.02.001</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2015" class="year-heading">2015</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M., Keimer, A., Leugering, G., & Wang, Z. (2015). <i><a class="title-link" href="https://doi.org/10.3934/nhm.2015.10.749" target="_blank" rel="noopener">ANALYSIS OF A SYSTEM OF NONLOCAL CONSERVATION LAWS FOR MULTI-COMMODITY FLOW ON NETWORKS</a></i>.  Networks and Heterogeneous Media, 10, 749–785. <a href="https://doi.org/10.3934/nhm.2015.10.749" target="_blank" rel="noopener">https://doi.org/10.3934/nhm.2015.10.749</a></li>
+    <li class="pubItem">Gugat, M. & Tröltzsch, F. (2015). <i><a class="title-link" href="https://doi.org/10.1016/j.automatica.2014.10.106" target="_blank" rel="noopener">Boundary feedback stabilization of the Schlögl system</a></i>.  Automatica, 51, 192–199. <a href="https://doi.org/10.1016/j.automatica.2014.10.106" target="_blank" rel="noopener">https://doi.org/10.1016/j.automatica.2014.10.106</a></li>
+    <li class="pubItem">Gugat, M. (2015). <i><a class="title-link" href="https://doi.org/10.1137/140977023" target="_blank" rel="noopener">EXPONENTIAL STABILIZATION OF THE WAVE EQUATION BY DIRICHLET INTEGRAL FEEDBACK</a></i>.  SIAM Journal on Control and Optimization, 53, 526–546. <a href="https://doi.org/10.1137/140977023" target="_blank" rel="noopener">https://doi.org/10.1137/140977023</a></li>
+    <li class="pubItem">Gugat, M. (2015). <i><a class="title-link" href="https://doi.org/10.1007/978-3-319-18890-4" target="_blank" rel="noopener">Optimal Boundary Control and Boundary Stabilization of Hyperbolic Systems</a></i>.  Birkhäuser. <a href="https://doi.org/10.1007/978-3-319-18890-4" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-319-18890-4</a></li>
+    <li class="pubItem">Gugat, M., Hante, F., Hirsch-Dick, M., & Leugering, G. (2015). <i><a class="title-link" href="https://doi.org/10.3934/nhm.2015.10.295" target="_blank" rel="noopener">STATIONARY STATES IN GAS NETWORKS</a></i>.  Networks and Heterogeneous Media, 10, 295–320. <a href="https://doi.org/10.3934/nhm.2015.10.295" target="_blank" rel="noopener">https://doi.org/10.3934/nhm.2015.10.295</a></li>
+    <li class="pubItem">Leugering, G. & Gugat, M. (2015). <i><a class="title-link" href="https://doi.org/10.1051/cocv/2015038" target="_blank" rel="noopener">Time delay in optimal control loops for wave equations</a></i>.  Esaim-Control Optimisation and Calculus of Variations. <a href="https://doi.org/10.1051/cocv/2015038" target="_blank" rel="noopener">https://doi.org/10.1051/cocv/2015038</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2014" class="year-heading">2014</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2014). <i><a class="title-link" href="https://doi.org/10.1016/j.sysconle.2014.01.007" target="_blank" rel="noopener">Boundary feedback stabilization of the telegraph equation: Decay rates for vanishing damping term</a></i>.  Systems & Control Letters, 66, 72–84. <a href="https://doi.org/10.1016/j.sysconle.2014.01.007" target="_blank" rel="noopener">https://doi.org/10.1016/j.sysconle.2014.01.007</a></li>
+    <li class="pubItem">Gugat, M. (2014). <i><a class="title-link" href="https://doi.org/10.1007/s40065-014-0110-9" target="_blank" rel="noopener">Norm-minimal Neumann boundary control of the wave equation</a></i>.  Arabian Journal of Mathematics, 4, 41–58. <a href="https://doi.org/10.1007/s40065-014-0110-9" target="_blank" rel="noopener">https://doi.org/10.1007/s40065-014-0110-9</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2013" class="year-heading">2013</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2013). <i><a class="title-link" href="https://doi.org/10.1061/(ASCE)NM.2153-5477.0000075" target="_blank" rel="noopener">Efficient Numerical Evaluation of Semianalytical Models for Squeeze Film Damping for Torsion Mirrors</a></i>.  Journal of Nanomechanics and Micromechanic, 3. <a href="https://doi.org/10.1061/(ASCE)NM.2153-5477.0000075" target="_blank" rel="noopener">https://doi.org/10.1061/(ASCE)NM.2153-5477.0000075</a></li>
+    <li class="pubItem">Gugat, M., Dick, M., & Leugering, G. (2013). <i><a class="title-link" href="https://doi.org/10.1007/978-3-642-36062-6_26" target="_blank" rel="noopener">Stabilization of the Gas Flow in Star-Shaped Networks by Feedback Controls with Varying Delay</a></i>.  System Modeling and Optimization (pp. 255–265). <a href="https://doi.org/10.1007/978-3-642-36062-6_26" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-642-36062-6_26</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2012" class="year-heading">2012</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. & Sokolowski, J. (2012). <i><a class="title-link" href="https://doi.org/10.1080/00036811.2012.724404" target="_blank" rel="noopener">A note on the approximation of Dirichlet boundary control problems for the wave equation on curved domains</a></i>.  Applicable Analysis, 92, 2200–2214. <a href="https://doi.org/10.1080/00036811.2012.724404" target="_blank" rel="noopener">https://doi.org/10.1080/00036811.2012.724404</a></li>
+    <li class="pubItem">Gugat, M. (2012). <i><a class="title-link" href="https://doi.org/10.3390/app2020479" target="_blank" rel="noopener">Closed Form Representations of Some Series in Darlings Model for Squeeze Film Damping with a Rectangular Plate</a></i>.  Applied Sciences, 2, 479–484. <a href="https://doi.org/10.3390/app2020479" target="_blank" rel="noopener">https://doi.org/10.3390/app2020479</a></li>
+    <li class="pubItem">Gugat, M. (2012). <i><a class="title-link" href="https://doi.org/10.1137/110859269" target="_blank" rel="noopener">Contamination Source Determination in Water Distribution Networks</a></i>.  SIAM Journal on Applied Mathematics, 72, 1772–1791. <a href="https://doi.org/10.1137/110859269" target="_blank" rel="noopener">https://doi.org/10.1137/110859269</a></li>
+    <li class="pubItem">Hirsch-Dick, M., Gugat, M., & Leugering, G. (2012). <i><a class="title-link" href="https://doi.org/10.1109/MMAR.2012.6347931" target="_blank" rel="noopener">Feedback stabilization of quasilinear hyperbolic systems with varying delays</a></i>.  Methods and Models in Automation and Robotics (MMAR) (pp. 125–130). <a href="https://doi.org/10.1109/MMAR.2012.6347931" target="_blank" rel="noopener">https://doi.org/10.1109/MMAR.2012.6347931</a></li>
+    <li class="pubItem">Gugat, M., Leugering, G., Tamasoiu, S. O., & Wang, K. (2012). <i><a class="title-link" href="https://doi.org/10.1007/s11401-012-0727-y" target="_blank" rel="noopener">H (2)-stabilization of the Isothermal Euler equations: a Lyapunov function approach</a></i>.  Chinese Annals of Mathematics Series B, 33, 479–500. <a href="https://doi.org/10.1007/s11401-012-0727-y" target="_blank" rel="noopener">https://doi.org/10.1007/s11401-012-0727-y</a></li>
+    <li class="pubItem">Hirsch-Dick, M., Gugat, M., Herty, M., & Steffensen, S. (2012). <i><a class="title-link" href="https://doi.org/10.1080/00207179.2012.703787" target="_blank" rel="noopener">On the relaxation approximation of boundary control of the isothermal Euler equations</a></i>.  International Journal of Control, 85, 1766–1778. <a href="https://doi.org/10.1080/00207179.2012.703787" target="_blank" rel="noopener">https://doi.org/10.1080/00207179.2012.703787</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2011" class="year-heading">2011</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. & Tucsnak, M. (2011). <i><a class="title-link" href="https://doi.org/10.1016/j.sysconle.2011.01.004" target="_blank" rel="noopener">An example for the switching delay feedback stabilization of an infinite dimensional system: The boundary stabilization of a string</a></i>.  Systems & Control Letters, 60, 226–230. <a href="https://doi.org/10.1016/j.sysconle.2011.01.004" target="_blank" rel="noopener">https://doi.org/10.1016/j.sysconle.2011.01.004</a></li>
+    <li class="pubItem">Gugat, M. & Herty, M. (2011). <i><a class="title-link" href="https://doi.org/10.1080/02331934.2011.588230" target="_blank" rel="noopener">A smoothed–penalty iteration for state constrained optimal control problems for partial differential equations</a></i>.  Optimization, 62, 379–395. <a href="https://doi.org/10.1080/02331934.2011.588230" target="_blank" rel="noopener">https://doi.org/10.1080/02331934.2011.588230</a></li>
+    <li class="pubItem">Hirsch-Dick, M., Gugat, M., & Leugering, G. (2011). <i><a class="title-link" href="https://doi.org/10.3934/naco.2011.1.225" target="_blank" rel="noopener">A strict H1-Lyapunov function and feedback stabilization for the isothermal Euler equations with friction</a></i>.  Numerical Algebra, Control and Optimization, 1, 225–244. <a href="https://doi.org/10.3934/naco.2011.1.225" target="_blank" rel="noopener">https://doi.org/10.3934/naco.2011.1.225</a></li>
+    <li class="pubItem">Gugat, M. & Herty, M. (2011). <i><a class="title-link" href="https://doi.org/10.1051/cocv/2009035" target="_blank" rel="noopener">Existence of classical solutions and feedback stabilization for the flow in gas networks</a></i>.  Esaim-Control Optimisation and Calculus of Variations, 17, 28–51. <a href="https://doi.org/10.1051/cocv/2009035" target="_blank" rel="noopener">https://doi.org/10.1051/cocv/2009035</a></li>
+    <li class="pubItem">Gugat, M., Hirsch-Dick, M., & Leugering, G. (2011). <i><a class="title-link" href="https://doi.org/10.1137/100799824" target="_blank" rel="noopener">Gas Flow in Fan-Shaped Networks: Classical Solutions and Feedback Stabilization</a></i>.  SIAM Journal on Control and Optimization, 49, 2101–2117. <a href="https://doi.org/10.1137/100799824" target="_blank" rel="noopener">https://doi.org/10.1137/100799824</a></li>
+    <li class="pubItem">Gugat, M. & Grimm, V. (2011). <i><a class="title-link" href="https://doi.org/10.1007/s10589-009-9289-7" target="_blank" rel="noopener">Optimal boundary control of the wave equation with pointwise control constraints</a></i>.  Computational Optimization and Applications, 49, 123–147. <a href="https://doi.org/10.1007/s10589-009-9289-7" target="_blank" rel="noopener">https://doi.org/10.1007/s10589-009-9289-7</a></li>
+    <li class="pubItem">Gugat, M. & Hirsch-Dick, M. (2011). <i><a class="title-link" href="https://doi.org/10.3934/mcrf.2011.1.469" target="_blank" rel="noopener">Time-delayed boundary feedback stabilization of the isothermal Euler equations with friction</a></i>.  Mathematical Control and Related Fields, 1, 469–491. <a href="https://doi.org/10.3934/mcrf.2011.1.469" target="_blank" rel="noopener">https://doi.org/10.3934/mcrf.2011.1.469</a></li>
+    <li class="pubItem">Gugat, M., Herty, M., Klar, A., Leugering, G., & Schleper, V. (2011). <i><a class="title-link" href="https://doi.org/10.1007/978-3-0348-0133-1_7" target="_blank" rel="noopener">Well-posedness of networked hyperbolic systems of balance laws</a></i>.  Constrained Optimization and Optimal Control for Partial Differential Equations (pp. 123–146). <a href="https://doi.org/10.1007/978-3-0348-0133-1_7" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-0348-0133-1_7</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2010" class="year-heading">2010</span>
+  <ul class="year-list">
+    <li class="pubItem">Maas, R., Sehr, A., Gugat, M., & Kellermann, W. (2010). <i><a class="title-link" href="https://doi.org/10.5281/zenodo.41948" target="_blank" rel="noopener">A highly efficient optimization scheme for remos-based distant-talking speech recognition</a></i>.  18th European Signal Processing Conference, EUSIPCO 2010 (pp. 1983–1987). <a href="https://doi.org/10.5281/zenodo.41948" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.41948</a></li>
+    <li class="pubItem">Gugat, M. & Grimm, V. (2010). <i><a class="title-link" href="https://doi.org/10.1137/090768084" target="_blank" rel="noopener">Approximation of Semigroups and Related Operator Functions by Resolvent Series</a></i>.  SIAM Journal on Numerical Analysis, 48, 1826–1845. <a href="https://doi.org/10.1137/090768084" target="_blank" rel="noopener">https://doi.org/10.1137/090768084</a></li>
+    <li class="pubItem">Gugat, M. (2010). <i><a class="title-link" href="https://doi.org/10.1093/imamci/dnq007" target="_blank" rel="noopener">Boundary feedback stabilization by time delay for one-dimensional wave equations</a></i>.  IMA Journal of Mathematical Control and Information, 27, 189–203. <a href="https://doi.org/10.1093/imamci/dnq007" target="_blank" rel="noopener">https://doi.org/10.1093/imamci/dnq007</a></li>
+    <li class="pubItem">Hirsch-Dick, M., Gugat, M., & Leugering, G. (2010). <i><a class="title-link" href="https://doi.org/10.3934/nhm.2010.5.691" target="_blank" rel="noopener">Classical solutions and feedback stabilization for the gas flow in a sequence of pipes</a></i>.  Networks and Heterogeneous Media, 5, 691–709. <a href="https://doi.org/10.3934/nhm.2010.5.691" target="_blank" rel="noopener">https://doi.org/10.3934/nhm.2010.5.691</a></li>
+    <li class="pubItem">Gugat, M., Herty, M., & Schleper, V. (2010). <i><a class="title-link" href="https://doi.org/10.1002/mma.1394" target="_blank" rel="noopener">Flow control in gas networks: Exact controllability to a given demand</a></i>.  Mathematical Methods in the Applied Sciences, 34, 745–757. <a href="https://doi.org/10.1002/mma.1394" target="_blank" rel="noopener">https://doi.org/10.1002/mma.1394</a></li>
+    <li class="pubItem">Hopfgartner, C., Scholz, I., Gugat, M., Leugering, G., & Hornegger, J. (2010). <i><a class="title-link" href="http://www5.informatik.uni-erlangen.de/Forschung/Publikationen/2010/Hopfgartner10-IRW.pdf" target="_blank" rel="noopener">Intensity-based 3-D Reconstruction with Non-linear Optimization</a></i>.  ICGST International Journal on Graphics, Vision and Image Processing, 10.0, 27–37.</li>
+    <li class="pubItem">Gugat, M., Abele-Brehm, A., & Klamroth, K. (2010). <i><a class="title-link" href="http://www.optimization-online.org/DB_HTML/2010/02/2547.html" target="_blank" rel="noopener">Optimal location of family homes for dual career couples</a></i>.  (Submitted).</li>
+    <li class="pubItem">Eichfelder, G. & Gugat, M. (2010). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Eichfelder%2C%20G.%20%26%20Gugat%2C%20M.%20Optimierung%20mit%20mehreren%20konkurrierenden%20Zielen" target="_blank" rel="noopener">Optimierung mit mehreren konkurrierenden Zielen</a></i>.  Das Wirtschaftsstudium, 571–578.</li>
+    <li class="pubItem">Gugat, M. (2010). <i><a class="title-link" href="https://doi.org/10.1109/MMAR.2010.5587248" target="_blank" rel="noopener">Stabilizing a Vibrating String by Time Delay</a></i>.  15th International Conference on Methods and Models in Automation and Robotics (MMAR), 2010 (pp. 144–147). <a href="https://doi.org/10.1109/MMAR.2010.5587248" target="_blank" rel="noopener">https://doi.org/10.1109/MMAR.2010.5587248</a></li>
+    <li class="pubItem">Gugat, M. & Sigalotti, M. (2010). <i><a class="title-link" href="https://doi.org/10.3934/nhm.2010.5.299" target="_blank" rel="noopener">Stars of vibrating strings: Switching boundary feedback stabilization</a></i>.  Networks and Heterogeneous Media, 5, 299–314. <a href="https://doi.org/10.3934/nhm.2010.5.299" target="_blank" rel="noopener">https://doi.org/10.3934/nhm.2010.5.299</a></li>
+    <li class="pubItem">Gugat, M. & Herty, M. (2010). <i><a class="title-link" href="https://doi.org/10.1080/10556780903002750" target="_blank" rel="noopener">The smoothed-penalty algorithm for state constrained optimal control problems for partial differential equations</a></i>.  Optimization Methods & Software, 25, 573–599. <a href="https://doi.org/10.1080/10556780903002750" target="_blank" rel="noopener">https://doi.org/10.1080/10556780903002750</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2009" class="year-heading">2009</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. & Leugering, G. (2009). <i><a class="title-link" href="https://doi.org/10.1016/j.anihpc.2008.01.002" target="_blank" rel="noopener">Global boundary controllability of the Saint-Venant system for sloped canals with friction</a></i>.  Annales de l’Institut Henri Poincaré - Analyse Non Linéaire, 26, 257–270. <a href="https://doi.org/10.1016/j.anihpc.2008.01.002" target="_blank" rel="noopener">https://doi.org/10.1016/j.anihpc.2008.01.002</a></li>
+    <li class="pubItem">Gugat, M. (2009). <i><a class="title-link" href="https://doi.org/10.1590/S1807-03022009000200006" target="_blank" rel="noopener">Lavrentiev-prox-regularization for optimal control of PDEs with state constraints</a></i>.  Computational and Applied Mathematics, 28, 231–257. <a href="https://doi.org/10.1590/S1807-03022009000200006" target="_blank" rel="noopener">https://doi.org/10.1590/S1807-03022009000200006</a></li>
+    <li class="pubItem">Gugat, M., Keimer, A., & Leugering, G. (2009). <i><a class="title-link" href="https://doi.org/10.1002/zamm.200800196" target="_blank" rel="noopener">Optimal distributed control of the wave equation subject to state constraints</a></i>.  ZAMM - Zeitschrift für angewandte Mathematik und Mechanik, 89, 420–444. <a href="https://doi.org/10.1002/zamm.200800196" target="_blank" rel="noopener">https://doi.org/10.1002/zamm.200800196</a></li>
+    <li class="pubItem">Gugat, M. (2009). <i><a class="title-link" href="https://doi.org/10.1137/080725921" target="_blank" rel="noopener">Penalty Techniques for State Constrained Optimal Control Problems with the Wave Equation</a></i>.  SIAM Journal on Control and Optimization, 48, 3026–3051. <a href="https://doi.org/10.1137/080725921" target="_blank" rel="noopener">https://doi.org/10.1137/080725921</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2008" class="year-heading">2008</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. & Leugering, G. (2008). <i><a class="title-link" href="https://doi.org/10.1051/cocv:2007044" target="_blank" rel="noopener">L-infinity-norm minimal control of the wave equation: On the weakness of the bang-bang principle</a></i>.  Esaim-Control Optimisation and Calculus of Variations, 14, 254–283. <a href="https://doi.org/10.1051/cocv:2007044" target="_blank" rel="noopener">https://doi.org/10.1051/cocv:2007044</a></li>
+    <li class="pubItem">Gugat, M. (2008). <i><a class="title-link" href="https://doi.org/10.1093/imamci/dnm014" target="_blank" rel="noopener">Optimal boundary feedback stabilization of a string with moving boundary</a></i>.  IMA Journal of Mathematical Control and Information, 25, 111–121. <a href="https://doi.org/10.1093/imamci/dnm014" target="_blank" rel="noopener">https://doi.org/10.1093/imamci/dnm014</a></li>
+    <li class="pubItem">Gugat, M. (2008). <i><a class="title-link" href="https://doi.org/10.1002/zamm.200700154" target="_blank" rel="noopener">Optimal switching boundary control of a string to rest in finite time</a></i>.  ZAMM - Zeitschrift für angewandte Mathematik und Mechanik, 88, 283–305. <a href="https://doi.org/10.1002/zamm.200700154" target="_blank" rel="noopener">https://doi.org/10.1002/zamm.200700154</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2007" class="year-heading">2007</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M., Herty, M., Klar, A., & Leugering, G. (2007). <i><a class="title-link" href="https://doi.org/10.1051/m2an:2006037" target="_blank" rel="noopener">Conservation Law Constrained Optimization</a></i>.  Esaim-Mathematical Modelling and Numerical Analysis-Modelisation Mathematique Et Analyse Numerique, 40, 939–960. <a href="https://doi.org/10.1051/m2an:2006037" target="_blank" rel="noopener">https://doi.org/10.1051/m2an:2006037</a></li>
+    <li class="pubItem">Hopfgartner, C., Scholz, I., Gugat, M., Leugering, G., & Hornegger, J. (2007). <i><a class="title-link" href="http://www.am.uni-erlangen.de/de/preprints2000.html" target="_blank" rel="noopener">Intensity based Three-Dimensional Reconstruction with Nonlinear Optimization</a></i>.  (Submitted).</li>
+    <li class="pubItem">Gugat, M. (2007). <i><a class="title-link" href="https://doi.org/10.1007/978-3-7643-7721-2_4" target="_blank" rel="noopener">Optimal Boundary Control in Flood Management</a></i>.  International Series of Numerical Mathematics (pp. 69–94). <a href="https://doi.org/10.1007/978-3-7643-7721-2_4" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-7643-7721-2_4</a></li>
+    <li class="pubItem">Gugat, M. (2007). <i><a class="title-link" href="https://doi.org/10.1137/06065636x" target="_blank" rel="noopener">Optimal Energy Control in Finite Time by varying the Length of the String</a></i>.  SIAM Journal on Control and Optimization, 46, 1705–17025. <a href="https://doi.org/10.1137/06065636x" target="_blank" rel="noopener">https://doi.org/10.1137/06065636x</a></li>
+    <li class="pubItem">Gugat, M., Tucsnak, M., & Sigalotti, M. (2007). <i><a class="title-link" href="https://doi.org/10.23919/ECC.2007.7068766" target="_blank" rel="noopener">Robustness analysis for the boundary control of the string equation</a></i>.  Proceedings of the 9th European Control Conference, Kos, Greece, 2007. (pp. –). <a href="https://doi.org/10.23919/ECC.2007.7068766" target="_blank" rel="noopener">https://doi.org/10.23919/ECC.2007.7068766</a></li>
+    <li class="pubItem">Gugat, M. & Pfeiffer, B. (2007). <i><a class="title-link" href="https://doi.org/10.1007/s00186-007-0165-x" target="_blank" rel="noopener">Weber problems with mixed distances and regional demand</a></i>.  Mathematical Methods of Operations Research, 66, 419–449. <a href="https://doi.org/10.1007/s00186-007-0165-x" target="_blank" rel="noopener">https://doi.org/10.1007/s00186-007-0165-x</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2006" class="year-heading">2006</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2006). <i><a class="title-link" href="https://doi.org/10.1007/3-540-28258-0_10" target="_blank" rel="noopener">L1-Optimal boundary control of a string to rest in finite time</a></i>.  Recent Advances in Optimization (pp. 149–162). <a href="https://doi.org/10.1007/3-540-28258-0_10" target="_blank" rel="noopener">https://doi.org/10.1007/3-540-28258-0_10</a></li>
+    <li class="pubItem">Gugat, M. (2006). <i><a class="title-link" href="https://doi.org/10.1002/zamm.200410236" target="_blank" rel="noopener">Optimal boundary control of a string to rest in finite time with continuous state</a></i>.  ZAMM - Zeitschrift für angewandte Mathematik und Mechanik, 86, 134–150. <a href="https://doi.org/10.1002/zamm.200410236" target="_blank" rel="noopener">https://doi.org/10.1002/zamm.200410236</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2005" class="year-heading">2005</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M., Leugering, G., & Sklyar, G. (2005). <i><a class="title-link" href="https://doi.org/10.1137/S0363012903419212" target="_blank" rel="noopener">Lp-optimal boundary control for the wave equation,</a></i>.  SIAM Journal on Control and Optimization, 44, 49–74. <a href="https://doi.org/10.1137/S0363012903419212" target="_blank" rel="noopener">https://doi.org/10.1137/S0363012903419212</a></li>
+    <li class="pubItem">Gugat, M. (2005). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Gugat%2C%20M.%20Nodal%20Control%20of%20Conservation%20Laws%20on%20Networks" target="_blank" rel="noopener">Nodal Control of Conservation Laws on Networks</a></i>.  Control and Boundary Analysis (pp. 201–214).</li>
+    <li class="pubItem">Gugat, M., Herty, M., Klar, A., & Leugering, G. (2005). <i><a class="title-link" href="https://doi.org/10.1007/s10957-005-5499-z" target="_blank" rel="noopener">Optimal Control for Traffic Flow Networks</a></i>.  Journal of Optimization Theory and Applications, 126, 589–616. <a href="https://doi.org/10.1007/s10957-005-5499-z" target="_blank" rel="noopener">https://doi.org/10.1007/s10957-005-5499-z</a></li>
+    <li class="pubItem">Gugat, M. (2005). <i><a class="title-link" href="http://www.ici.ro/camo/journal/v7n1.htm" target="_blank" rel="noopener">Optimal Control of Networked Hyperbolic Systems: Evaluation of Derivatives</a></i>.  Advanced Modeling and Optimization, 7, 9–37.</li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2004" class="year-heading">2004</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M., Leugering, G., & Schmidt, E. J. P. G. (2004). <i><a class="title-link" href="https://doi.org/10.1002/mma.471" target="_blank" rel="noopener">Global controllability between steady supercritical flows in channel networks</a></i>.  Mathematical Methods in the Applied Sciences, 27, 781–802. <a href="https://doi.org/10.1002/mma.471" target="_blank" rel="noopener">https://doi.org/10.1002/mma.471</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2003" class="year-heading">2003</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2003). <i><a class="title-link" href="https://doi.org/10.1137/S0363012902409660" target="_blank" rel="noopener">Boundary Controllability between Sub- and Supercritical Flow</a></i>.  SIAM Journal on Control and Optimization, 42, 1056–1070. <a href="https://doi.org/10.1137/S0363012902409660" target="_blank" rel="noopener">https://doi.org/10.1137/S0363012902409660</a></li>
+    <li class="pubItem">Leugering, G. & Gugat, M. (2003). <i><a class="title-link" href="https://doi.org/10.1016/S0294-1449(02)00004-5" target="_blank" rel="noopener">Global boundary controllability of the de St. Venant equations between steady states</a></i>.  Annales de l’Institut Henri Poincaré - Analyse Non Linéaire, 20, 1–11. <a href="https://doi.org/10.1016/S0294-1449(02)00004-5" target="_blank" rel="noopener">https://doi.org/10.1016/S0294-1449(02)00004-5</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2002" class="year-heading">2002</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2002). <i><a class="title-link" href="https://doi.org/10.1023/A:1016091803139" target="_blank" rel="noopener">Analytic Solutions of L-infinity optimal control problems for the wave equation</a></i>.  Journal of Optimization Theory and Applications, 114, 397–421. <a href="https://doi.org/10.1023/A:1016091803139" target="_blank" rel="noopener">https://doi.org/10.1023/A:1016091803139</a></li>
+    <li class="pubItem">Gugat, M. & Leugering, G. (2002). <i><a class="title-link" href="https://doi.org/10.1023/A:1015472323967" target="_blank" rel="noopener">Regularization of L-∞ optimal control problems for distributed parameter systems</a></i>.  Computational Optimization and Applications, 22, 151–192. <a href="https://doi.org/10.1023/A:1015472323967" target="_blank" rel="noopener">https://doi.org/10.1023/A:1015472323967</a></li>
+    <li class="pubItem">Gugat, M. & Leugering, G. (2002). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Gugat%2C%20M.%20%26%20Leugering%2C%20G.%20Solutions%20of%20L-p-norm-minimal%20control%20problems%20for%20the%20wave%20equation" target="_blank" rel="noopener">Solutions of L-p-norm-minimal control problems for the wave equation</a></i>.  Computational and Applied Mathematics, 21, 227–244.</li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2001" class="year-heading">2001</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2001). <i><a class="title-link" href="https://doi.org/10.1051/cocv:2001113" target="_blank" rel="noopener">Controllability of a slowly rotating Timoshenko beam</a></i>.  Esaim-Control Optimisation and Calculus of Variations, 6, 333–360. <a href="https://doi.org/10.1051/cocv:2001113" target="_blank" rel="noopener">https://doi.org/10.1051/cocv:2001113</a></li>
+    <li class="pubItem">Gugat, M., Leugering, G., Schittkowski, K., & Schmidt, E. J. P. G. (2001). <i><a class="title-link" href="https://doi.org/10.1007/978-3-662-04331-8_16" target="_blank" rel="noopener">Modelling, stabilization and control of flow in networks of open channels</a></i>.  Online Optimization of Large Scale Systems (pp. 251–270). <a href="https://doi.org/10.1007/978-3-662-04331-8_16" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-662-04331-8_16</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2000" class="year-heading">2000</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (2000). <i><a class="title-link" href="https://doi.org/10.1016/S0377-0427(99)00291-5" target="_blank" rel="noopener">A Newton method for the computation of time-optimal boundary controls of one-dimensional vibrating systems</a></i>.  Journal of Computational and Applied Mathematics, 114, 103–119. <a href="https://doi.org/10.1016/S0377-0427(99)00291-5" target="_blank" rel="noopener">https://doi.org/10.1016/S0377-0427(99)00291-5</a></li>
+    <li class="pubItem">Gugat, M. (2000). <i><a class="title-link" href="https://doi.org/10.1007/s101070050016" target="_blank" rel="noopener">Error bounds for infinite systems of convex inequalities without Slater’s condition</a></i>.  Mathematical Programming, 88, 255–275. <a href="https://doi.org/10.1007/s101070050016" target="_blank" rel="noopener">https://doi.org/10.1007/s101070050016</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-1999" class="year-heading">1999</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (1999). <i><a class="title-link" href="https://doi.org/10.1007/s10107990058a" target="_blank" rel="noopener">A parametric view on the Mangasarian-Fromovitz constraint qualification</a></i>.  Mathematical Programming, 85, 643–653. <a href="https://doi.org/10.1007/s10107990058a" target="_blank" rel="noopener">https://doi.org/10.1007/s10107990058a</a></li>
+    <li class="pubItem">Gugat, M. (1999). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Gugat%2C%20M.%20Time-Parametric%20Control%3A%20Uniform%20Convergence%20of%20the%20optimal%20value%20functions%20of%20the%20discretized%20problems" target="_blank" rel="noopener">Time-Parametric Control: Uniform Convergence of the optimal value functions of the discretized problems</a></i>.  Control and Cybernetics, 28, 7–33.</li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-1998" class="year-heading">1998</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (1998). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Gugat%2C%20M.%20Parametric%20Convex%20Optimization%3A%20One-Sided%20Derivatives%20of%20the%20Value%20Function%20in%20Singular%20Parameters" target="_blank" rel="noopener">Parametric Convex Optimization: One-Sided Derivatives of the Value Function in Singular Parameters</a></i>.  Karl der Große und sein Nachwirken: 1200 Jahre Kultur und Wissenschaft in Europa. Band 2: Mathematisches Wissen (pp. 471–483).</li>
+    <li class="pubItem">Gugat, M. (1998). <i><a class="title-link" href="https://doi.org/10.1023/A:1021759318653" target="_blank" rel="noopener">Prox-Regularization Methods for Generalized Fractional Programming</a></i>.  Journal of Optimization Theory and Applications, 99, 691–722. <a href="https://doi.org/10.1023/A:1021759318653" target="_blank" rel="noopener">https://doi.org/10.1023/A:1021759318653</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-1997" class="year-heading">1997</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (1997). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Gugat%2C%20M.%20Parametric%20Disjunctive%20Programming%3A%20One-Sided%20Differentiability%20of%20the%20Value%20Function" target="_blank" rel="noopener">Parametric Disjunctive Programming: One-Sided Differentiability of the Value Function</a></i>.  Journal of Optimization Theory and Applications, 92, 285–310.</li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-1996" class="year-heading">1996</span>
+  <ul class="year-list">
+    <li class="pubItem">Gugat, M. (1996). <i><a class="title-link" href="https://doi.org/10.1287/mnsc.42.10.1493" target="_blank" rel="noopener">A Fast Algorithm for a Class of Generalized Fractional Programs</a></i>.  Management Science, 42, 1493–1499. <a href="https://doi.org/10.1287/mnsc.42.10.1493" target="_blank" rel="noopener">https://doi.org/10.1287/mnsc.42.10.1493</a></li>
+    <li class="pubItem">Gugat, M. (1996). <i><a class="title-link" href="https://doi.org/10.1007/s003659900010" target="_blank" rel="noopener">An Algorithm for Chebyshev Approximation by Rationals with Constrained Denominators</a></i>.  Constructive Approximation, 12, 197–221. <a href="https://doi.org/10.1007/s003659900010" target="_blank" rel="noopener">https://doi.org/10.1007/s003659900010</a></li>
+    <li class="pubItem">Gugat, M. (1996). <i><a class="title-link" href="https://doi.org/10.1007/BF02143129" target="_blank" rel="noopener">The Newton differential correction algorithm for rational Chebyshev approximation with constrained denominators</a></i>.  Numerical Algorithms, 13, 107–122. <a href="https://doi.org/10.1007/BF02143129" target="_blank" rel="noopener">https://doi.org/10.1007/BF02143129</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <footer class="pub-footer">
+    © 2025–<span id="pubYear"></span> Powered by Darlis Bracho Tudares | <a href="https://darlisbt.github.io/" target="_blank" rel="noopener">darlisbt.github.io</a>
+  </footer>
+</div>
+
+<script>
+(function(){
+  const wrapper = document.querySelector('.researcher-publications-container');
+  if (!wrapper) return;
+  const searchBox = wrapper.querySelector('#pubSearchBox');
+  const pubCountEl = wrapper.querySelector('#pub-count');
+  const yearEl = wrapper.querySelector('#pubYear');
+  const items = wrapper.querySelectorAll('.pubItem');
+
+  // Dynamically set current year in the footer
+  if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+  }
+
+  // Send iframe resize info ("dcn-resize") to parent webpage when embedded
+  function getFrameId() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const fromQuery = params.get('frameId');
+      if (fromQuery) return fromQuery;
+    } catch (e) {}
+    try {
+      if (window.frameElement && window.frameElement.id) return window.frameElement.id;
+    } catch (e) {}
+    if (window.name) return window.name;
+    return 'publicationsFrame';
+  }
+
+  let lastSentHeight = 0;
+  function sendResize() {
+    if (!window.parent || window.parent === window) return;
+    const height = Math.ceil(wrapper.getBoundingClientRect().height);
+    if (height > 0 && height !== lastSentHeight) {
+      lastSentHeight = height;
+      window.parent.postMessage({
+        type: 'dcn-resize',
+        frameId: getFrameId(),
+        height: height
+      }, '*');
+    }
+  }
+
+  // Live search and publication count filter
+  if (searchBox && pubCountEl) {
+    searchBox.addEventListener('input', function(e) {
+      const q = e.target.value.toLowerCase().trim();
+      let visible = 0;
+      items.forEach(function(it) {
+        const text = it.textContent.toLowerCase();
+        const show = !q || text.includes(q);
+        it.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      pubCountEl.textContent = visible;
+      sendResize();
+    });
+  }
+
+  // Smooth scroll for year jump links and back to top (supports both standalone & iframe embeds)
+  wrapper.addEventListener('click', function(ev) {
+    const link = ev.target.closest('.year-link, .back-top');
+    if (!link) return;
+    const targetId = link.getAttribute('href');
+    if (targetId && targetId.startsWith('#')) {
+      const targetEl = wrapper.querySelector(targetId);
+      if (targetEl) {
+        ev.preventDefault();
+        if (window.parent && window.parent !== window) {
+          const offsetTop = targetId === '#pubTop'
+            ? 0
+            : Math.max(0, Math.round(targetEl.getBoundingClientRect().top));
+          window.parent.postMessage({
+            type: 'dcn-scroll',
+            frameId: getFrameId(),
+            targetId: targetId,
+            offsetTop: offsetTop
+          }, '*');
+        }
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  });
+
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(sendResize).observe(wrapper);
+  }
+  window.addEventListener('load', sendResize);
+  window.addEventListener('resize', sendResize);
+  sendResize();
+})();
+</script>
