@@ -9,7 +9,7 @@
   • SS 21/22: Mathematik für Ingenieure B2<br>
   • WS 21/22: Mathematik für Ingenieure B3<br>
   • WS 20/21: Mathematik für Ingenieure B1<br>
-
+&nbsp;
   • <a target="_blank" href="https://www.studon.fau.de/studon/goto.php?target=crs_3298198">Übungen zur Mathematik für Ingenieure B1</a> MB,WING,BPT-M<br>
   Attention<br>
   Mo. 08:15 – 09:45H, Raum H16<br>
@@ -19,20 +19,20 @@
   Do. 16:15 – 17:45H, Raum K2-119 | Raum K1-119 Brose-Saal<br>
   Fr. 10:15-11:45H, Raum H16<br>
   Subject: PF WING-BA-MB ab Sem. 1, PF MB-BA ab Sem. 1, PF WING-BA-ET ab Sem. 1, PF BPT-BA- M ab Sem. 1<br>
-
+&nbsp;
   • <a target="_blank" href="https://www.studon.fau.de/studon/goto.php?target=crs_3298198">Coaching für Tutoren/-innen in der Ingenieurmathematik</a><br>
   Attention<br>
   Mi. 16:00-17:00H<br>
   Di. 14:00-16:00H<br>
   Mi 10:00-12:00H, Zoom meeting room<br>
   Subject: PF WING-BA-MB 1, PF MB-BA 1, PF WING-BA-ET 1, PF BPT-BA-M 1<br>
-
+&nbsp;
   • <a target="_blank" href="https://www.studon.fau.de/studon/goto.php?target=crs_3298198">Mathematik für Ingenieure B1: MB, WING,BPT-M</a> (Wintersemester 2020/21)<br>
   Attention<br>
   Mo. 14:15 – 15:45H<br>
   Di. 10:15 – 11:45H<br>
   Subject: PF WING-BA-MB 1, PF MB-BA 1, PF WING-BA-ET 1, PF BPT-BA-M 1<br>
-
+&nbsp;
   • <a target="_blank" href="https://www.video.uni-erlangen.de/course/id/1527">FAU Video Portal | Course ID527</a><br>
 
 </div>
@@ -66,7 +66,43 @@ html, body {
   var params = new URLSearchParams(window.location.search);
   var frameId = params.get("frameId");
 
-  function sendHeight() {
+  // Send iframe resize info ("dcn-resize") to parent webpage when embedded
+  function getFrameId() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const fromQuery = params.get('frameId');
+      if (fromQuery) return fromQuery;
+    } catch (e) {}
+    try {
+      if (window.frameElement && window.frameElement.id) return window.frameElement.id;
+    } catch (e) {}
+    if (window.name) return window.name;
+    return 'publicationsFrame';
+  }
+
+  let lastSentHeight = 0;
+  function sendResize() {
+    if (!window.parent || window.parent === window) return;
+    const height = Math.ceil(wrapper.getBoundingClientRect().height);
+    if (height > 0 && height !== lastSentHeight) {
+      lastSentHeight = height;
+      window.parent.postMessage({
+        type: 'dcn-resize',
+        frameId: getFrameId(),
+        height: height
+      }, '*');
+    }
+  }
+
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(sendResize).observe(wrapper);
+  }
+  window.addEventListener('load', sendResize);
+  window.addEventListener('resize', sendResize);
+  sendResize();
+})();
+
+/*  function sendHeight() {
     var wrapper = document.getElementById("dcn-content-wrapper");
     // Measure the exact height of the content wrapper + body margins
     var height = wrapper 
@@ -100,4 +136,5 @@ html, body {
     new ResizeObserver(sendHeight).observe(target);
   }
 })();
+*/
 </script>
