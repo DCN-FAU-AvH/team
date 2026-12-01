@@ -66,43 +66,7 @@ html, body {
   var params = new URLSearchParams(window.location.search);
   var frameId = params.get("frameId");
 
-  // Send iframe resize info ("dcn-resize") to parent webpage when embedded
-  function getFrameId() {
-    try {
-      const params = new URLSearchParams(window.location.search);
-      const fromQuery = params.get('frameId');
-      if (fromQuery) return fromQuery;
-    } catch (e) {}
-    try {
-      if (window.frameElement && window.frameElement.id) return window.frameElement.id;
-    } catch (e) {}
-    if (window.name) return window.name;
-    return 'publicationsFrame';
-  }
-
-  let lastSentHeight = 0;
-  function sendResize() {
-    if (!window.parent || window.parent === window) return;
-    const height = Math.ceil(wrapper.getBoundingClientRect().height);
-    if (height > 0 && height !== lastSentHeight) {
-      lastSentHeight = height;
-      window.parent.postMessage({
-        type: 'dcn-resize',
-        frameId: getFrameId(),
-        height: height
-      }, '*');
-    }
-  }
-
-  if (typeof ResizeObserver !== 'undefined') {
-    new ResizeObserver(sendResize).observe(wrapper);
-  }
-  window.addEventListener('load', sendResize);
-  window.addEventListener('resize', sendResize);
-  sendResize();
-})();
-
-/*  function sendHeight() {
+  function sendHeight() {
     var wrapper = document.getElementById("dcn-content-wrapper");
     // Measure the exact height of the content wrapper + body margins
     var height = wrapper 
@@ -136,5 +100,4 @@ html, body {
     new ResizeObserver(sendHeight).observe(target);
   }
 })();
-*/
 </script>
