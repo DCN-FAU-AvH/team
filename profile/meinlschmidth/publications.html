@@ -1,1 +1,186 @@
+<style>
+.researcher-publications-container {
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+.researcher-publications-container .header-row { margin-bottom: 12px; }
+.researcher-publications-container h2.pub-header { font-size: 1.5rem; margin: 0 0 10px 0; color: var(--dcn-blue); font-weight: 700; }
+.researcher-publications-container #pubSearchBox {
+  padding: 10px 14px;
+  width: 100%;
+  max-width: 680px;
+  margin-bottom: 14px;
+  font-size: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.researcher-publications-container #pubSearchBox:focus {
+  border-color: var(--dcn-blue);
+  box-shadow: 0 0 0 3px rgba(5, 49, 106, 0.15);
+}
+.researcher-publications-container .year-nav { margin: 1rem 0; font-size: 0.95rem; line-height: 1.8; }
+.researcher-publications-container .year-nav a { color: var(--dcn-blue); text-decoration: none; margin: 0 0.25rem; font-weight: 600; }
+.researcher-publications-container .year-nav a:hover { text-decoration: underline; color: var(--dcn-accent); }
+.researcher-publications-container hr { border: 0; border-top: 1px solid var(--dcn-border); margin: 1.5rem 0; }
+.researcher-publications-container .year-heading {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--dcn-blue);
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid var(--dcn-border);
+}
+.researcher-publications-container ul.year-list { list-style: none; padding-left: 0; margin: 0 0 1.5rem 0; }
+.researcher-publications-container .pubItem {
+  margin-bottom: 0.75rem;
+  background: #f8fafc;
+  padding: 0.85rem 1.1rem;
+  border-radius: 6px;
+  border-left: 3px solid #cbd5e1;
+  transition: border-color 0.2s, background 0.2s;
+}
+.researcher-publications-container .pubItem:hover { background: #f1f5f9; border-left-color: var(--dcn-blue); }
+.researcher-publications-container .title-link,
+.researcher-publications-container .pubItem i a { color: var(--dcn-blue); text-decoration: none; font-weight: 600; }
+.researcher-publications-container .title-link:hover,
+.researcher-publications-container .pubItem i a:hover { text-decoration: underline; color: var(--dcn-accent); }
+.researcher-publications-container .pubItem a { color: var(--dcn-blue); }
+.researcher-publications-container .back-top { display: inline-block; margin-top: 6px; font-size: 0.85rem; color: var(--dcn-subtext); text-decoration: none; }
+.researcher-publications-container .back-top:hover { text-decoration: underline; color: var(--dcn-blue); }
+.researcher-publications-container .pubItem.hidden { display: none !important; }
+.researcher-publications-container footer.pub-footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--dcn-border);
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+.researcher-publications-container footer.pub-footer a { color: var(--dcn-subtext); }
+</style>
 
+<div class="researcher-publications-container" id="pubTop">
+  <div class="header-row">
+    <h2 class="pub-header" id="pub-header">Publications (<span id="pub-count">15</span>)</h2>
+    <input id="pubSearchBox" type="text" placeholder="Search publications... (author, title, year, journal)" />
+  </div>
+
+  <div class="year-nav">Jump to year: <a class="year-link" href="#year-2025">2025</a> • <a class="year-link" href="#year-2024">2024</a> • <a class="year-link" href="#year-2021">2021</a> • <a class="year-link" href="#year-2020">2020</a> • <a class="year-link" href="#year-2019">2019</a> • <a class="year-link" href="#year-2018">2018</a> • <a class="year-link" href="#year-2017">2017</a> • <a class="year-link" href="#year-2016">2016</a></div>
+  <hr/>
+
+  <span id="year-2025" class="year-heading">2025</span>
+  <ul class="year-list">
+    <li class="pubItem">Bonifacius, L., Hoppe, F., Meinlschmidt, H., & Neitzel, I. (2025). <i><a class="title-link" href="https://doi.org/10.3934/mcrf.2025037" target="_blank" rel="noopener">Optimal control of quasilinear parabolic PDEs with gradient terms and pointwise constraints on the gradient of the state</a></i>.  Mathematical Control and Related Fields, 15, 1284–1319. <a href="https://doi.org/10.3934/mcrf.2025037" target="_blank" rel="noopener">https://doi.org/10.3934/mcrf.2025037</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2024" class="year-heading">2024</span>
+  <ul class="year-list">
+    <li class="pubItem">Meinlschmidt, H., Sons, M., & Stemmler, M. (2024). <i><a class="title-link" href="https://doi.org/10.1007/978-3-031-56318-8_5" target="_blank" rel="noopener">A variational approach to Continuous Time Dynamic Models</a></i>.  Dependent Data in Social Sciences Research - Forms, Issues and Methods of Analysis (second edition). <a href="https://doi.org/10.1007/978-3-031-56318-8_5" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-031-56318-8_5</a></li>
+    <li class="pubItem">Hoppe, F., Meinlschmidt, H., & Neitzel, I. (2024). <i><a class="title-link" href="https://doi.org/10.3934/eect.2024025" target="_blank" rel="noopener">GLOBAL-IN-TIME SOLUTIONS AND HÖLDER CONTINUITY FOR QUASILINEAR PARABOLIC PDES WITH MIXED BOUNDARY CONDITIONS IN THE BESSEL DUAL SCALE</a></i>.  Evolution Equations and Control Theory, 13, 1250–1286. <a href="https://doi.org/10.3934/eect.2024025" target="_blank" rel="noopener">https://doi.org/10.3934/eect.2024025</a></li>
+    <li class="pubItem">Haller, R., Meinlschmidt, H., & Rehberg, J. (2024). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Haller%2C%20R.%2C%20Meinlschmidt%2C%20H.%2C%20%26%20Rehberg%2C%20J.%20H%C3%B6lder%20regularity%20for%20domains%20of%20fractional%20powers%20of%20elliptic%20operators%20with%20mixed%20boundary%20conditions" target="_blank" rel="noopener">Hölder regularity for domains of fractional powers of elliptic operators with mixed boundary conditions</a></i>.  Pure and Applied Functional Analysis, 9, 169–194.</li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2021" class="year-heading">2021</span>
+  <ul class="year-list">
+    <li class="pubItem">Meinlschmidt, H. & Rehberg, J. (2021). <i><a class="title-link" href="https://doi.org/10.1016/j.jde.2021.01.032" target="_blank" rel="noopener">Extrapolated elliptic regularity and application to the van Roosbroeck system of semiconductor equations</a></i>.  Journal of Differential Equations, 280, 375–404. <a href="https://doi.org/10.1016/j.jde.2021.01.032" target="_blank" rel="noopener">https://doi.org/10.1016/j.jde.2021.01.032</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2020" class="year-heading">2020</span>
+  <ul class="year-list">
+    <li class="pubItem">Chill, R., Meinlschmidt, H., & Rehberg, J. (2020). <i><a class="title-link" href="https://doi.org/10.1007/s00028-020-00642-6" target="_blank" rel="noopener">On the numerical range of second-order elliptic operators with mixed boundary conditions in Lp</a></i>.  Journal of Evolution Equations. <a href="https://doi.org/10.1007/s00028-020-00642-6" target="_blank" rel="noopener">https://doi.org/10.1007/s00028-020-00642-6</a></li>
+    <li class="pubItem">Meinlschmidt, H., Meyer, C., & Walter, S. (2020). <i><a class="title-link" href="https://doi.org/10.46298/jnsao-2020-5800" target="_blank" rel="noopener">Optimal control of an abstract evolution variational inequality with application in homogenized plasticity</a></i>.  Journal of Nonsmooth Analysis and Optimization, 1. <a href="https://doi.org/10.46298/jnsao-2020-5800" target="_blank" rel="noopener">https://doi.org/10.46298/jnsao-2020-5800</a></li>
+    <li class="pubItem">Kunisch, K. & Meinlschmidt, H. (2020). <i><a class="title-link" href="https://doi.org/10.1016/j.matpur.2020.03.006" target="_blank" rel="noopener">Optimal control of an energy-critical semilinear wave equation in 3D with spatially integrated control constraints</a></i>.  Journal De Mathematiques Pures Et Appliquees, 138, 46–87. <a href="https://doi.org/10.1016/j.matpur.2020.03.006" target="_blank" rel="noopener">https://doi.org/10.1016/j.matpur.2020.03.006</a></li>
+    <li class="pubItem">Meinlschmidt, H., Meyer, C., & Rehberg, J. (2020). <i><a class="title-link" href="https://www.heldermann.de/JCA/JCA27/JCA272/jca27025.htm" target="_blank" rel="noopener">Regularization for optimal control problems associated to nonlinear evolution equations</a></i>.  Journal of Convex Analysis, 27, 443–485.</li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2019" class="year-heading">2019</span>
+  <ul class="year-list">
+    <li class="pubItem">Haller-Dintelmann, R., Meinlschmidt, H., & Wollner, W. (2019). <i><a class="title-link" href="https://doi.org/10.1007/s10231-018-0818-9" target="_blank" rel="noopener">Higher regularity for solutions to elliptic systems in divergence form subject to mixed boundary conditions</a></i>.  Annali Di Matematica Pura Ed Applicata, 198, 1227–1241. <a href="https://doi.org/10.1007/s10231-018-0818-9" target="_blank" rel="noopener">https://doi.org/10.1007/s10231-018-0818-9</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2018" class="year-heading">2018</span>
+  <ul class="year-list">
+    <li class="pubItem">Horstmann, D., Meinlschmidt, H., & Rehberg, J. (2018). <i><a class="title-link" href="https://doi.org/10.1088/1361-6544/aaa2e1" target="_blank" rel="noopener">The full Keller-Segel model is well-posed on nonsmooth domains</a></i>.  Nonlinearity, 31, 1560–1592. <a href="https://doi.org/10.1088/1361-6544/aaa2e1" target="_blank" rel="noopener">https://doi.org/10.1088/1361-6544/aaa2e1</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2017" class="year-heading">2017</span>
+  <ul class="year-list">
+    <li class="pubItem">Meinlschmidt, H. (2017). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Meinlschmidt%2C%20H.%20Analysis%20and%20Optimal%20Control%20of%20Quasilinear%20Parabolic%20Evolution%20Equations%20in%20Divergence%20Form%20on%20Rough%20Domains" target="_blank" rel="noopener">Analysis and Optimal Control of Quasilinear Parabolic Evolution Equations in Divergence Form on Rough Domains</a></i>.  (Submitted).</li>
+    <li class="pubItem">Meinlschmidt, H., Meyer, C., & Rehberg, J. (2017). <i><a class="title-link" href="https://doi.org/10.1137/16M1072644" target="_blank" rel="noopener">Optimal control of the thermistor problem in three spatial dimensions, part 1: Existence of optimal solutions</a></i>.  SIAM Journal on Control and Optimization, 55, 2876–2904. <a href="https://doi.org/10.1137/16M1072644" target="_blank" rel="noopener">https://doi.org/10.1137/16M1072644</a></li>
+    <li class="pubItem">Meinlschmidt, H., Meyer, C., & Rehberg, J. (2017). <i><a class="title-link" href="https://doi.org/10.1137/16M1072656" target="_blank" rel="noopener">Optimal control of the thermistor problem in three spatial dimensions, part 2: Optimality conditions</a></i>.  SIAM Journal on Control and Optimization, 55, 2368–2392. <a href="https://doi.org/10.1137/16M1072656" target="_blank" rel="noopener">https://doi.org/10.1137/16M1072656</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2016" class="year-heading">2016</span>
+  <ul class="year-list">
+    <li class="pubItem">Meinlschmidt, H. & Rehberg, J. (2016). <i><a class="title-link" href="https://doi.org/10.3934/eect.2016.5.147" target="_blank" rel="noopener">Hölder-estimates for non-autonomous parabolic problems with rough data</a></i>.  Evolution Equations and Control Theory, 5, 147–184. <a href="https://doi.org/10.3934/eect.2016.5.147" target="_blank" rel="noopener">https://doi.org/10.3934/eect.2016.5.147</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <footer class="pub-footer">
+    © 2025–<span id="pubYear"></span> Powered by Darlis Bracho Tudares | <a href="https://darlisbt.github.io/" target="_blank" rel="noopener">darlisbt.github.io</a>
+  </footer>
+</div>
+
+<script>
+(function(){
+  const wrapper = document.querySelector('.researcher-publications-container');
+  if (!wrapper) return;
+  const searchBox = wrapper.querySelector('#pubSearchBox');
+  const pubCountEl = wrapper.querySelector('#pub-count');
+  const yearEl = wrapper.querySelector('#pubYear');
+  const items = wrapper.querySelectorAll('.pubItem');
+
+  // Dynamically set current year in the footer
+  if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+  }
+
+  // Live search and publication count filter
+  if (searchBox && pubCountEl) {
+    searchBox.addEventListener('input', function(e) {
+      const q = e.target.value.toLowerCase().trim();
+      let visible = 0;
+      items.forEach(function(it) {
+        const text = it.textContent.toLowerCase();
+        const show = !q || text.includes(q);
+        it.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      pubCountEl.textContent = visible;
+    });
+  }
+
+  // Smooth scroll for year jump links and back to top
+  wrapper.addEventListener('click', function(ev) {
+    const link = ev.target.closest('.year-link, .back-top');
+    if (!link) return;
+    const targetId = link.getAttribute('href');
+    if (targetId && targetId.startsWith('#')) {
+      const targetEl = wrapper.querySelector(targetId);
+      if (targetEl) {
+        ev.preventDefault();
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  });
+})();
+</script>
