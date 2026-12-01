@@ -1,0 +1,103 @@
+<div id="dcn-content-wrapper" style="overflow: hidden;font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;"><!-- profile_section: bio -->
+
+    <p>I am a Postdoctoral Researcher at <a href="https://dcn.nat.fau.eu/" target="_blank">FAU DCN-AvH</a>, the Chair for Dynamics, Control, Machine Learning and Numerics at FAU, Friedrich-Alexander-Universität Erlangen-Nürnberg.<br></p>
+
+    <p>I hold a Master of Science in Mathematics, graduating with Distinction, from Chaudhary Charan Singh University, Meerut, Uttar Pradesh, India.<br></p>
+
+    <p>I received my PhD in Mathematics from the Department of Mathematics, Indian Institute of Technology Roorkee (IIT Roorkee), India, under the supervision of Dr. Manil T. Mohan. My doctoral thesis, "Random Dynamics of Convective Brinkman–Forchheimer Equations," focused on the stochastic analysis of nonlinear fluid flow models and their long-term dynamical behavior. In recognition of the quality and impact of my doctoral research, I was honored with the Excellence in Doctoral Research Award–2024 (Best Thesis Award) at IIT Roorkee.<br></p>
+
+    <p>Following my PhD, I worked as a Postdoctoral Fellow at the Tata Institute of Fundamental Research – Centre for Applicable Mathematics (TIFR-CAM), Bengaluru, India, from December 2023 to June 2024, where I collaborated with Prof. Ujjwal Koley.<br>
+    Subsequently, I joined the Center for Mathematics and Applications (NOVA Math), NOVA School of Science and Technology (NOVA FCT), Caparica, Portugal, as a Postdoctoral Fellow, where I worked from June 2024 to June 2026 in collaboration with Prof. Fernanda Cipriano.</p>
+
+    <p>My primary research interests include:<br></p>
+    <p>Mathematical Fluid Dynamics: Analytical and stochastic aspects of fluid flow models, including the Euler equations, Navier–Stokes equations, Convective Brinkman–Forchheimer equations, and Third-Grade fluid models, as well as control-theoretic aspects of stochastic fluid systems.<br></p>
+    <p>Stochastic Analysis: Well-posedness of stochastic partial differential equations, random dynamical systems, invariant measures, ergodicity, long-time behavior, and related asymptotic properties.<br></p>
+
+    <p style="margin-top: 10px;">• PhD Thesis: <a href="http://shodhbhagirathi.iitr.ac.in:8081/jspui/handle/123456789/20160" target="_blank">Random Dynamics Of Convective Brinkman-Forchheimer Equations</a> (November 2023)</p>
+
+    <div id="researcher-research"></div><!-- profile_section: research -->
+    <h3 style="color: #04316A; font-weight: 700; letter-spacing: 0.02rem;">Research interests</h3>
+    <p>My research interests include <br></p>
+
+    <p>Mathematical Fluid Dynamics: <br></p>
+    • Analytical and stochastic aspects of fluid flow models, <br>
+    • including the Euler equations, <br>
+    • Navier–Stokes equations, <br>
+    • Convective Brinkman–Forchheimer equations, <br>
+    • Third-Grade fluid models, <br>
+    • control-theoretic aspects of stochastic fluid systems <br>
+
+    <p>Stochastic Analysis: </p>
+    • Well-posedness of stochastic partial differential equations, <br>
+    • random dynamical systems, <br>
+    • invariant measures, <br>
+    • ergodicity, <br>
+    • long-time behavior, <br>
+    • related asymptotic properties <br>
+
+</div>
+
+<style>
+html, body {
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.section-bio-container{
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+
+.section-bio-container a, p a { color: #05316A; text-decoration: underline; margin: 0; font-weight: 600; }
+.section-bio-container a:hover, p a:hover { text-decoration: underline; }
+
+</style>
+<script>
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  var frameId = params.get("frameId");
+
+  function sendHeight() {
+    var wrapper = document.getElementById("dcn-content-wrapper");
+    // Measure the exact height of the content wrapper + body margins
+    var height = wrapper 
+      ? Math.ceil(wrapper.getBoundingClientRect().height) 
+      : Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+
+    if (height > 0) {
+      window.parent.postMessage({ 
+        type: "dcn-resize", 
+        frameId: frameId, 
+        height: height 
+      }, "*");
+    }
+  }
+
+  // Fire at every stage of rendering so nothing gets cropped
+  window.addEventListener("DOMContentLoaded", sendHeight);
+  window.addEventListener("load", sendHeight);
+  window.addEventListener("resize", sendHeight);
+  
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(sendHeight);
+  }
+
+  // Fallback timers for slow network/font rendering
+  setTimeout(sendHeight, 150);
+  setTimeout(sendHeight, 600);
+
+  if (typeof ResizeObserver !== "undefined") {
+    var target = document.getElementById("dcn-content-wrapper") || document.body;
+    new ResizeObserver(sendHeight).observe(target);
+  }
+})();
+</script>
