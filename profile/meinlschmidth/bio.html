@@ -1,0 +1,94 @@
+<div id="dcn-content-wrapper" style="overflow: hidden;font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;"><!-- profile_section: bio -->
+    <p>I am an assistant professor (W1) at <a href="https://dcn.nat.fau.eu/" target="_blank">FAU DCN-AvH</a>, the Chair for Dynamics, Control, Machine Learning and Numerics at FAU, Friedrich-Alexander-Universität Erlangen-Nürnberg since March 2021.</p>
+    <p>I am working on optimal control of partial differential equations and applied analysis in general.<br></p>
+    
+    <p>I obtained both my Diploma (Oct 2011) and PhD (March 2017) in mathematics at TU Darmstadt, Germany; my PhD supervisor was Stefan Ulbrich.<br></p>
+    <p>I then moved to RICAM in Linz, Austria, for a PostDoc position in the “Optimization and Optimal Control” group of Karl Kunisch, in September 2017.<br></p>
+    
+    <p style="margin-top: 10px;">• PhD Thesis: <a href="https://dcn.nat.fau.eu/wp-content/uploads/PhDThesis-HannesMeinlschmidt-20March2017.pdf" target="_blank">Analysis and Optimal Control of Quasilinear Parabolic Evolution Equations on Rough Domains</a> (March 2017)</p>
+
+    <div id="researcher-research"></div><!-- profile_section: research -->
+    &nbsp;
+    <h3 style="color: #04316A; font-weight: 700; letter-spacing: 0.02rem;">Research interests</h3>
+    <p>My research interests concern problems at the intersection of (optimal) control and optimization with the analysis of PDEs. This includes<br></p>
+    <p>• regularization aspects on the optimization side</p>
+    <p>• regularity theory for elliptic and parabolic evolution equations on the analysis side</p>
+
+    <p>The research questions I consider are motivated mostly by</p>
+    <p>• optimal control problems subject to strongly nonlinear (coupled systems of) time- dependent PDEs,</p>
+    <p>• real-world applications with nonsmooth data</p>
+
+
+    
+    <div id="researcher-awards"></div><!-- profile_section: awards -->
+    &nbsp;
+    <h3 style="color: #04316A; font-weight: 700; letter-spacing: 0.02rem;">Fellowships and Awards</h3>
+    <p>• <a href="https://cris.fau.de/awards/265994293/" target="_blank">Preis für hervorragende wissenschaftliche Leistungen</a> (2018) TU Darmstadt<br></p>
+    <p>• Award for outstanding scientific achievements for the best PhD dissertation at the Department of Mathematics at TU Darmstadt in 2017<br></p>
+
+</div>
+
+<style>
+html, body {
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.section-bio-container{
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+
+.section-bio-container a, p a { color: #05316A; text-decoration: underline; margin: 0; font-weight: 600; }
+.section-bio-container a:hover, p a:hover { text-decoration: underline; }
+
+</style>
+<script>
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  var frameId = params.get("frameId");
+
+  function sendHeight() {
+    var wrapper = document.getElementById("dcn-content-wrapper");
+    // Measure the exact height of the content wrapper + body margins
+    var height = wrapper 
+      ? Math.ceil(wrapper.getBoundingClientRect().height) 
+      : Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+
+    if (height > 0) {
+      window.parent.postMessage({ 
+        type: "dcn-resize", 
+        frameId: frameId, 
+        height: height 
+      }, "*");
+    }
+  }
+
+  // Fire at every stage of rendering so nothing gets cropped
+  window.addEventListener("DOMContentLoaded", sendHeight);
+  window.addEventListener("load", sendHeight);
+  window.addEventListener("resize", sendHeight);
+  
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(sendHeight);
+  }
+
+  // Fallback timers for slow network/font rendering
+  setTimeout(sendHeight, 150);
+  setTimeout(sendHeight, 600);
+
+  if (typeof ResizeObserver !== "undefined") {
+    var target = document.getElementById("dcn-content-wrapper") || document.body;
+    new ResizeObserver(sendHeight).observe(target);
+  }
+})();
+</script>
