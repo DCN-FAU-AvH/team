@@ -1,0 +1,91 @@
+<div id="dcn-content-wrapper" style="overflow: hidden;font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;"><!-- profile_section: bio -->
+
+    <p>I got my PhD at at <a href="https://dcn.nat.fau.eu/" target="_blank">FAU DCN-AvH</a>, the Chair for Dynamics, Control, Machine Learning and Numerics – Alexander von Humboldt Professorship at Friedrich-Alexander-Universität Erlangen-Nürnberg, Bavaria (Germany).</p>
+
+    <p>I am a postdoctoral researcher at Università di Pisa. Previously I have been a postdoc at the "Chaire d'Analyse Mathématique, Calcul des Variations et Équations aux Dérivées Partielles" led by Maria Colombo at EPFL, École Polytechnique Fédérale de Lausanne.</p>
+
+    <p>My main research interests lie in the analysis and control of partial differential equations. More specifically, I've been working on the following topics: conservation laws; transport with rough velocity fields; flows on networks; local and nonlocal (degenerate higher-order) parabolic PDEs; free boundary problems; variational and topological methods for the study of nonlinear problems.</p>
+
+    <p style="margin-top: 10px;">• PhD Thesis: <a href="https://dcn.nat.fau.eu/wp-content/uploads/FAUDCNAvH_PhDthesis_nicolaDeNitti_2023.pdf" target="_blank">Analysis, control, and singular limits for hyperbolic conservation laws</a> (July 2023)</p>
+
+    <div id="researcher-research"></div><!-- profile_section: research -->
+    &nbsp;
+    <h3 style="color: #04316A; font-weight: 700; letter-spacing: 0.02rem;">Research interests</h3>
+    <p></p>My main research interests lie in the analysis and control of partial differential equations. </p>
+    <p></p>More specifically, I've been working on the following topics: </p>
+    <p></p>• conservation laws,</p>
+    <p></p>• transport with rough velocity fields,</p>
+    <p></p>• flows on networks,</p>
+    <p></p>• local and nonlocal (degenerate higher-order) parabolic PDEs, </p>
+    <p></p>• free boundary problems, </p>
+    <p>• variational and topological methods for the study of nonlinear problems</p>
+
+    <div id="researcher-awards"></div><!-- profile_section: awards -->
+    &nbsp;
+
+</div>
+
+<style>
+html, body {
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.section-bio-container{
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+
+.section-bio-container a, p a { color: #05316A; text-decoration: underline; margin: 0; font-weight: 600; }
+.section-bio-container a:hover, p a:hover { text-decoration: underline; }
+
+</style>
+<script>
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  var frameId = params.get("frameId");
+
+  function sendHeight() {
+    var wrapper = document.getElementById("dcn-content-wrapper");
+    // Measure the exact height of the content wrapper + body margins
+    var height = wrapper 
+      ? Math.ceil(wrapper.getBoundingClientRect().height) 
+      : Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+
+    if (height > 0) {
+      window.parent.postMessage({ 
+        type: "dcn-resize", 
+        frameId: frameId, 
+        height: height 
+      }, "*");
+    }
+  }
+
+  // Fire at every stage of rendering so nothing gets cropped
+  window.addEventListener("DOMContentLoaded", sendHeight);
+  window.addEventListener("load", sendHeight);
+  window.addEventListener("resize", sendHeight);
+  
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(sendHeight);
+  }
+
+  // Fallback timers for slow network/font rendering
+  setTimeout(sendHeight, 150);
+  setTimeout(sendHeight, 600);
+
+  if (typeof ResizeObserver !== "undefined") {
+    var target = document.getElementById("dcn-content-wrapper") || document.body;
+    new ResizeObserver(sendHeight).observe(target);
+  }
+})();
+</script>
