@@ -1,1 +1,182 @@
+<style>
+.researcher-publications-container {
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+.researcher-publications-container .header-row { margin-bottom: 12px; }
+.researcher-publications-container h2.pub-header { font-size: 1.5rem; margin: 0 0 10px 0; color: var(--dcn-blue); font-weight: 700; }
+.researcher-publications-container #pubSearchBox {
+  padding: 10px 14px;
+  width: 100%;
+  max-width: 680px;
+  margin-bottom: 14px;
+  font-size: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.researcher-publications-container #pubSearchBox:focus {
+  border-color: var(--dcn-blue);
+  box-shadow: 0 0 0 3px rgba(5, 49, 106, 0.15);
+}
+.researcher-publications-container .year-nav { margin: 1rem 0; font-size: 0.95rem; line-height: 1.8; }
+.researcher-publications-container .year-nav a { color: var(--dcn-blue); text-decoration: none; margin: 0 0.25rem; font-weight: 600; }
+.researcher-publications-container .year-nav a:hover { text-decoration: underline; color: var(--dcn-accent); }
+.researcher-publications-container hr { border: 0; border-top: 1px solid var(--dcn-border); margin: 1.5rem 0; }
+.researcher-publications-container .year-heading {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--dcn-blue);
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid var(--dcn-border);
+}
+.researcher-publications-container ul.year-list { list-style: none; padding-left: 0; margin: 0 0 1.5rem 0; }
+.researcher-publications-container .pubItem {
+  margin-bottom: 0.75rem;
+  background: #f8fafc;
+  padding: 0.85rem 1.1rem;
+  border-radius: 6px;
+  border-left: 3px solid #cbd5e1;
+  transition: border-color 0.2s, background 0.2s;
+}
+.researcher-publications-container .pubItem:hover { background: #f1f5f9; border-left-color: var(--dcn-blue); }
+.researcher-publications-container .title-link,
+.researcher-publications-container .pubItem i a { color: var(--dcn-blue); text-decoration: none; font-weight: 600; }
+.researcher-publications-container .title-link:hover,
+.researcher-publications-container .pubItem i a:hover { text-decoration: underline; color: var(--dcn-accent); }
+.researcher-publications-container .pubItem a { color: var(--dcn-blue); }
+.researcher-publications-container .back-top { display: inline-block; margin-top: 6px; font-size: 0.85rem; color: var(--dcn-subtext); text-decoration: none; }
+.researcher-publications-container .back-top:hover { text-decoration: underline; color: var(--dcn-blue); }
+.researcher-publications-container .pubItem.hidden { display: none !important; }
+.researcher-publications-container footer.pub-footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--dcn-border);
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+.researcher-publications-container footer.pub-footer a { color: var(--dcn-subtext); }
+</style>
 
+<div class="researcher-publications-container" id="pubTop">
+  <div class="header-row">
+    <h2 class="pub-header" id="pub-header">Publications (<span id="pub-count">21</span>)</h2>
+    <input id="pubSearchBox" type="text" placeholder="Search publications... (author, title, year, journal)" />
+  </div>
+
+  <div class="year-nav">Jump to year: <a class="year-link" href="#year-2026">2026</a> • <a class="year-link" href="#year-2025">2025</a> • <a class="year-link" href="#year-2024">2024</a> • <a class="year-link" href="#year-2023">2023</a> • <a class="year-link" href="#year-2022">2022</a> • <a class="year-link" href="#year-2021">2021</a></div>
+  <hr/>
+
+  <span id="year-2026" class="year-heading">2026</span>
+  <ul class="year-list">
+    <li class="pubItem">Coclite, G. M., De Nitti, N., Maddalena, F., Orlando, G., & Zuazua Iriondo, E. (2026). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Coclite%2C%20G.%20M.%2C%20De%20Nitti%2C%20N.%2C%20Maddalena%2C%20F.%2C%20Orlando%2C%20G.%2C%20%26%20Zuazua%20Iriondo%2C%20E.%20Exponential%20convergence%20to%20steady-states%20for%20trajectories%20of%20a%20damped%20dynamical%20system%20modelling%20adhesive%20strings" target="_blank" rel="noopener">Exponential convergence to steady-states for trajectories of a damped dynamical system modelling adhesive strings</a></i>.  (Submitted).</li>
+    <li class="pubItem">Crin-Barat, T., De Nitti, N., & Zuazua, E. (2026). <i><a class="title-link" href="https://dcn.nat.fau.eu/wp-content/uploads/PartLocDissip-tCrinBarat-nDeNitti-eZuazua.pdf" target="_blank" rel="noopener">On the decay of one-dimensional locally and partially dissipated and hyperbolic systems</a></i>.  (Submitted).</li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2025" class="year-heading">2025</span>
+  <ul class="year-list">
+    <li class="pubItem">Bárcena-Petisco, J. A., Cavalcante, M., Coclite, G. M., De Nitti, N., & Zuazua, E. (2025). <i><a class="title-link" href="https://doi.org/10.3934/mcrf.2024015" target="_blank" rel="noopener">Control of Hyperbolic and Parabolic Equations on Networks and Singular limits</a></i>.  Mathematical Control and Related Fields, 15, 348–389. <a href="https://doi.org/10.3934/mcrf.2024015" target="_blank" rel="noopener">https://doi.org/10.3934/mcrf.2024015</a></li>
+    <li class="pubItem">De Nitti, N., Serre, D., & Zuazua, E. (2025). <i><a class="title-link" href="https://doi.org/10.1007/s00033-025-02459-0" target="_blank" rel="noopener">Pointwise constraints for scalar conservation laws with positive wave velocity</a></i>.  Zeitschrift für Angewandte Mathematik und Physik, 76. <a href="https://doi.org/10.1007/s00033-025-02459-0" target="_blank" rel="noopener">https://doi.org/10.1007/s00033-025-02459-0</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2024" class="year-heading">2024</span>
+  <ul class="year-list">
+    <li class="pubItem">Coclite, G. M., De Nitti, N., Maddalena, F., Orlando, G., & Zuazua, E. (2024). <i><a class="title-link" href="https://doi.org/10.1142/S021820252450026X" target="_blank" rel="noopener">Exponential convergence to steady-states for trajectories of a damped dynamical system modeling adhesive strings</a></i>.  Mathematical Models & Methods in Applied Sciences. <a href="https://doi.org/10.1142/S021820252450026X" target="_blank" rel="noopener">https://doi.org/10.1142/S021820252450026X</a></li>
+    <li class="pubItem">De Nitti, N. & Djitté, S. M. (2024). <i><a class="title-link" href="https://doi.org/10.1016/j.na.2023.113478" target="_blank" rel="noopener">Fractional Hardy–Rellich inequalities via integration by parts</a></i>.  Nonlinear Analysis - Theory Methods & Applications, 243. <a href="https://doi.org/10.1016/j.na.2023.113478" target="_blank" rel="noopener">https://doi.org/10.1016/j.na.2023.113478</a></li>
+    <li class="pubItem">De Nitti, N. & Taranets, R. M. (2024). <i><a class="title-link" href="https://doi.org/10.1137/22M1510297" target="_blank" rel="noopener">INTERFACE PROPAGATION PROPERTIES FOR A NONLOCAL THIN-FILM EQUATION</a></i>.  SIAM Journal on Mathematical Analysis, 56, 173–196. <a href="https://doi.org/10.1137/22M1510297" target="_blank" rel="noopener">https://doi.org/10.1137/22M1510297</a></li>
+    <li class="pubItem">Coclite, G. M., Colombo, M., Crippa, G., De Nitti, N., Keimer, A., Marconi, E., Pflug, L., & Spinolo, L. V. (2024). <i><a class="title-link" href="https://doi.org/10.1142/S021989162440006X" target="_blank" rel="noopener">Oleinik-type estimates for nonlocal conservation laws and applications to the nonlocal-to-local limit</a></i>.  Journal of Hyperbolic Differential Equations, 21, 681–705. <a href="https://doi.org/10.1142/S021989162440006X" target="_blank" rel="noopener">https://doi.org/10.1142/S021989162440006X</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2023" class="year-heading">2023</span>
+  <ul class="year-list">
+    <li class="pubItem">Coclite, G. M., Coron, J. M., De Nitti, N., Keimer, A., & Pflug, L. (2023). <i><a class="title-link" href="https://doi.org/10.4171/AIHPC/58" target="_blank" rel="noopener">A general result on the approximation of local conservation laws by nonlocal conservation laws: The singular limit problem for exponential kernels</a></i>.  Annales de l’Institut Henri Poincaré - Analyse Non Linéaire, 40, 1205–1223. <a href="https://doi.org/10.4171/AIHPC/58" target="_blank" rel="noopener">https://doi.org/10.4171/AIHPC/58</a></li>
+    <li class="pubItem">De Nitti, N. & Konig, T. (2023). <i><a class="title-link" href="https://doi.org/10.1007/s00526-023-02446-1" target="_blank" rel="noopener">Critical functions and blow-up asymptotics for the fractional Brezis-Nirenberg problem in low dimension</a></i>.  Calculus of Variations and Partial Differential Equations, 62. <a href="https://doi.org/10.1007/s00526-023-02446-1" target="_blank" rel="noopener">https://doi.org/10.1007/s00526-023-02446-1</a></li>
+    <li class="pubItem">Coclite, G. M., De Nitti, N., Keimer, A., Pflug, L., & Zuazua, E. (2023). <i><a class="title-link" href="https://doi.org/10.1088/1361-6544/acf01d" target="_blank" rel="noopener">Long-time convergence of a nonlocal Burgers’ equation towards the local N-wave</a></i>.  Nonlinearity. <a href="https://doi.org/10.1088/1361-6544/acf01d" target="_blank" rel="noopener">https://doi.org/10.1088/1361-6544/acf01d</a></li>
+    <li class="pubItem">De Nitti, N. & Zuazua, E. (2023). <i><a class="title-link" href="https://doi.org/10.1007/s10013-022-00598-9" target="_blank" rel="noopener">On the Controllability of Entropy Solutions of Scalar Conservation Laws at a Junction via Lyapunov Methods</a></i>.  Vietnam Journal of Mathematics. <a href="https://doi.org/10.1007/s10013-022-00598-9" target="_blank" rel="noopener">https://doi.org/10.1007/s10013-022-00598-9</a></li>
+    <li class="pubItem">De Nitti, N. & König, T. (2023). <i><a class="title-link" href="https://doi.org/10.1016/j.jfa.2023.110093" target="_blank" rel="noopener">Stability with explicit constants of the critical points of the fractional Sobolev inequality and applications to fast diffusion</a></i>.  Journal of Functional Analysis, 285. <a href="https://doi.org/10.1016/j.jfa.2023.110093" target="_blank" rel="noopener">https://doi.org/10.1016/j.jfa.2023.110093</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2022" class="year-heading">2022</span>
+  <ul class="year-list">
+    <li class="pubItem">Bianchini, S. & De Nitti, N. (2022). <i><a class="title-link" href="https://doi.org/10.1007/s00205-022-01820-1" target="_blank" rel="noopener">Differentiability in Measure of the Flow Associated with a Nearly Incompressible BV Vector Field</a></i>.  Archive for Rational Mechanics and Analysis. <a href="https://doi.org/10.1007/s00205-022-01820-1" target="_blank" rel="noopener">https://doi.org/10.1007/s00205-022-01820-1</a></li>
+    <li class="pubItem">Coclite, G. M., De Nitti, N., Keimer, A., & Pflug, L. (2022). <i><a class="title-link" href="https://doi.org/10.1007/s00033-022-01766-0" target="_blank" rel="noopener">On existence and uniqueness of weak solutions to nonlocal conservation laws with BV kernels</a></i>.  Zeitschrift für Angewandte Mathematik und Physik, 73. <a href="https://doi.org/10.1007/s00033-022-01766-0" target="_blank" rel="noopener">https://doi.org/10.1007/s00033-022-01766-0</a></li>
+    <li class="pubItem">De Nitti, N., Hounkpe, F., & Schulz, S. (2022). <i><a class="title-link" href="https://doi.org/10.1088/1361-6544/ac3f8b" target="_blank" rel="noopener">On Liouville-type theorems for the 2D stationary MHD equations</a></i>.  Nonlinearity, 35, 870–888. <a href="https://doi.org/10.1088/1361-6544/ac3f8b" target="_blank" rel="noopener">https://doi.org/10.1088/1361-6544/ac3f8b</a></li>
+    <li class="pubItem">De Nitti, N. & Fischer, J. (2022). <i><a class="title-link" href="https://doi.org/10.1080/03605302.2022.2056702" target="_blank" rel="noopener">Sharp criteria for the waiting time phenomenon in solutions to the thin-film equation</a></i>.  Communications in Partial Differential Equations. <a href="https://doi.org/10.1080/03605302.2022.2056702" target="_blank" rel="noopener">https://doi.org/10.1080/03605302.2022.2056702</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2021" class="year-heading">2021</span>
+  <ul class="year-list">
+    <li class="pubItem">Bayen, A., Coron, J.-M., De Nitti, N., Keimer, A., & Pflug, L. (2021). <i><a class="title-link" href="https://doi.org/10.1007/s10013-021-00506-7" target="_blank" rel="noopener">Boundary Controllability and Asymptotic Stabilization of a Nonlocal Traffic Flow Model</a></i>.  Vietnam Journal of Mathematics. <a href="https://doi.org/10.1007/s10013-021-00506-7" target="_blank" rel="noopener">https://doi.org/10.1007/s10013-021-00506-7</a></li>
+    <li class="pubItem">Coclite, G. M., De Nitti, N., Keimer, A., & Pflug, L. (2021). <i><a class="title-link" href="https://doi.org/10.1016/j.na.2021.112370" target="_blank" rel="noopener">Singular limits with vanishing viscosity for nonlocal conservation laws</a></i>.  Nonlinear Analysis - Theory Methods & Applications. <a href="https://doi.org/10.1016/j.na.2021.112370" target="_blank" rel="noopener">https://doi.org/10.1016/j.na.2021.112370</a></li>
+    <li class="pubItem">Coclite, G. M., De Nitti, N., Keimer, A., & Pflug, L. (2021). <i><a class="title-link" href="https://doi.org/10.1016/j.na.2021.112370" target="_blank" rel="noopener">Singular limits with vanishing viscosity for nonlocal conservation laws</a></i>.  Nonlinear Analysis - Theory Methods & Applications, 211. <a href="https://doi.org/10.1016/j.na.2021.112370" target="_blank" rel="noopener">https://doi.org/10.1016/j.na.2021.112370</a></li>
+    <li class="pubItem">Coclite, G. M., De Nitti, N., Garavello, M., & Marcellini, F. (2021). <i><a class="title-link" href="https://doi.org/10.3934/nhm.2021011" target="_blank" rel="noopener">Vanishing viscosity for a 2 x 2 system modeling congested vehicular traffic</a></i>.  Networks and Heterogeneous Media, 16, 413–426. <a href="https://doi.org/10.3934/nhm.2021011" target="_blank" rel="noopener">https://doi.org/10.3934/nhm.2021011</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <footer class="pub-footer">
+    © 2025–<span id="pubYear"></span> Powered by Darlis Bracho Tudares | <a href="https://darlisbt.github.io/" target="_blank" rel="noopener">darlisbt.github.io</a>
+  </footer>
+</div>
+
+<script>
+(function(){
+  const wrapper = document.querySelector('.researcher-publications-container');
+  if (!wrapper) return;
+  const searchBox = wrapper.querySelector('#pubSearchBox');
+  const pubCountEl = wrapper.querySelector('#pub-count');
+  const yearEl = wrapper.querySelector('#pubYear');
+  const items = wrapper.querySelectorAll('.pubItem');
+
+  // Dynamically set current year in the footer
+  if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+  }
+
+  // Live search and publication count filter
+  if (searchBox && pubCountEl) {
+    searchBox.addEventListener('input', function(e) {
+      const q = e.target.value.toLowerCase().trim();
+      let visible = 0;
+      items.forEach(function(it) {
+        const text = it.textContent.toLowerCase();
+        const show = !q || text.includes(q);
+        it.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      pubCountEl.textContent = visible;
+    });
+  }
+
+  // Smooth scroll for year jump links and back to top
+  wrapper.addEventListener('click', function(ev) {
+    const link = ev.target.closest('.year-link, .back-top');
+    if (!link) return;
+    const targetId = link.getAttribute('href');
+    if (targetId && targetId.startsWith('#')) {
+      const targetEl = wrapper.querySelector(targetId);
+      if (targetEl) {
+        ev.preventDefault();
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  });
+})();
+</script>
