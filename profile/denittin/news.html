@@ -1,0 +1,115 @@
+<div id="dcn-content-wrapper" style="overflow: hidden; font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;">
+    <ul style="list-style:none; padding-left:0; margin:0;">
+      <li class='item'><!-- event -->
+      <a href="https://mod.fau.eu/events/mlpdes26/" target="_blank"><img style="margin-left:0" src="https://mod.fau.eu/wp-content/uploads/FAUMoD_MLPDES26_jun2026.png" /></a><br>
+      <a href="https://mod.fau.eu/events/mlpdes26/" target="_blank"><strong>#MLPDES25: </strong></a>Machine Learning and PDEs Workshop (2026)<br>
+      Authors: Nicola De Nitti (Organizing Committee)<br>
+      Date: June 22 - 24, 2026<br>
+      <a href="https://mod.fau.eu/events/mlpdes26/" target="_blank">See more</a>
+      </li>
+      <li class='item'><!-- event -->
+      <a href="https://mod.fau.eu/events/mlpdes25/" target="_blank"><img style="margin-left:0" src="https://mod.fau.eu/wp-content/uploads/FAUMoD_MLPDES25_april2025_img.png" /></a><br>
+      <a href="https://mod.fau.eu/events/mlpdes25/" target="_blank"><strong>#MLPDES25</strong></a>: Machine Learning and PDEs Workshop (2025)<br>
+      Authors: Nicola De Nitti (Organizing Committee)<br>
+      Date: April 28 - 30, 2025<br>
+      <a href="https://mod.fau.eu/events/mlpdes25/" target="_blank">See more</a>
+      </li>
+      <li class='item'><!-- event -->
+      <a href="https://dcn.nat.fau.eu/faudcnavh-seminar-20-sep-2024/" target="_blank"><img style="margin-left:0" src="https://dcn.nat.fau.eu/wp-content/uploads/FAUDCNAvHJrSeminar_nDeNitti_20sep2024.png" /></a><br>
+      <a href="https://dcn.nat.fau.eu/faudcnavh-seminar-20-sep-2024/" target="_blank"><strong>Optimal Regularity for the 2D Euler Equations in the Yudovich class</strong></a>. FAU DCN-AvH Seminar<br>
+      Authors: Nicola De Nitti<br>
+      Date: September 20, 2024<br>
+      <a href="https://dcn.nat.fau.eu/faudcnavh-seminar-20-sep-2024/" target="_blank">See more</a>
+      </li>
+      <li class='item'><!-- event -->
+      <a href="https://dcn.nat.fau.eu/events/phd-thesis-defense-by-n-de-nitti/" target="_blank"><img style="margin-left:0" src="https://dcn.nat.fau.eu/wp-content/uploads/FAUDCNAvH_PhDThesisDefense_nDeNitti_24jul2023.png" /></a><br>
+      PhD Thesis defense: <a href="https://dcn.nat.fau.eu/events/phd-thesis-defense-by-n-de-nitti/" target="_blank"><strong>Analysis, control, and singular limits for hyperbolic conservation laws</strong></a><br>
+      Authors: Nicola De Nitti<br>
+      Date: July 24, 2023<br>
+      <a href="https://dcn.nat.fau.eu/events/phd-thesis-defense-by-n-de-nitti/" target="_blank">See more</a>
+      </li>
+      <li class='item'><!-- poster -->
+      <a href="https://dcn.nat.fau.eu/poster-the-singular-limit-of-nonlocal-conservation-laws-to-local-conservation-laws/" target="_blank"><img style="margin-left:0" src="https://dcn.nat.fau.eu/wp-content/uploads/FAU-poster-cocliteCoronDeNitti-KeimerPflug-img.png" /></a><br>
+      <a href="https://dcn.nat.fau.eu/poster-the-singular-limit-of-nonlocal-conservation-laws-to-local-conservation-laws/" target="_blank"><strong>The Singular limit of Nonlocal conservation Laws to Local Conservation Laws</strong></a><br>
+      Authors: Giuseppe Maria Coclite, Jean-Michel Coron, Nicola De Nitti, Alexander Keimer, Lukas Pflug<br>
+      Date: March 1, 2021<br>
+      <a href="https://dcn.nat.fau.eu/poster-the-singular-limit-of-nonlocal-conservation-laws-to-local-conservation-laws/" target="_blank">See more</a>
+      </li>
+    </ul>
+</div>
+
+<style>
+ul li.item a img, ul li.item img{
+width:300px;
+height:169px;
+}
+html, body {
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.section-news-container {
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+
+.section-news-container ul li.item, ul li.item { margin: 0 0 50px 0; }
+.section-news-container ul li.item img { margin-left:0; }
+
+.section-news-container ul li.item a, #dcn-content-wrapper ul li.item a { color: #05316A; text-decoration: underline; margin: 0; font-weight: 600; }
+.section-news-container ul li.item a:hover, #dcn-content-wrapper ul li.item a:hover { text-decoration: underline; color: var(--dcn-accent); }
+
+#dcn-content-wrapper a, .section-news-container a, .section-news-container a { color: #05316A; text-decoration: underline; margin: 0; font-weight: 600; }
+#dcn-content-wrapper a:hover, .section-news-container a:hover, .section-news-container a:hover { text-decoration: underline; color: var(--dcn-accent); }
+
+</style>
+
+<script>
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  var frameId = params.get("frameId");
+
+  function sendHeight() {
+    var wrapper = document.getElementById("dcn-content-wrapper");
+    // Measure the exact height of the content wrapper + body margins
+    var height = wrapper 
+      ? Math.ceil(wrapper.getBoundingClientRect().height) 
+      : Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+
+    if (height > 0) {
+      window.parent.postMessage({ 
+        type: "dcn-resize", 
+        frameId: frameId, 
+        height: height 
+      }, "*");
+    }
+  }
+
+  // Fire at every stage of rendering so nothing gets cropped
+  window.addEventListener("DOMContentLoaded", sendHeight);
+  window.addEventListener("load", sendHeight);
+  window.addEventListener("resize", sendHeight);
+  
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(sendHeight);
+  }
+
+  // Fallback timers for slow network/font rendering
+  setTimeout(sendHeight, 150);
+  setTimeout(sendHeight, 600);
+
+  if (typeof ResizeObserver !== "undefined") {
+    var target = document.getElementById("dcn-content-wrapper") || document.body;
+    new ResizeObserver(sendHeight).observe(target);
+  }
+})();
+</script>
