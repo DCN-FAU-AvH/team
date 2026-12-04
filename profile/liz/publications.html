@@ -1,1 +1,153 @@
+<style>
+.researcher-publications-container {
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+.researcher-publications-container .header-row { margin-bottom: 12px; }
+.researcher-publications-container h2.pub-header { font-size: 1.5rem; margin: 0 0 10px 0; color: var(--dcn-blue); font-weight: 700; }
+.researcher-publications-container #pubSearchBox {
+  padding: 10px 14px;
+  width: 100%;
+  max-width: 680px;
+  margin-bottom: 14px;
+  font-size: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.researcher-publications-container #pubSearchBox:focus {
+  border-color: var(--dcn-blue);
+  box-shadow: 0 0 0 3px rgba(5, 49, 106, 0.15);
+}
+.researcher-publications-container .year-nav { margin: 1rem 0; font-size: 0.95rem; line-height: 1.8; }
+.researcher-publications-container .year-nav a { color: var(--dcn-blue); text-decoration: none; margin: 0 0.25rem; font-weight: 600; }
+.researcher-publications-container .year-nav a:hover { text-decoration: underline; color: var(--dcn-accent); }
+.researcher-publications-container hr { border: 0; border-top: 1px solid var(--dcn-border); margin: 1.5rem 0; }
+.researcher-publications-container .year-heading {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--dcn-blue);
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid var(--dcn-border);
+}
+.researcher-publications-container ul.year-list { list-style: none; padding-left: 0; margin: 0 0 1.5rem 0; }
+.researcher-publications-container .pubItem {
+  margin-bottom: 0.75rem;
+  background: #f8fafc;
+  padding: 0.85rem 1.1rem;
+  border-radius: 6px;
+  border-left: 3px solid #cbd5e1;
+  transition: border-color 0.2s, background 0.2s;
+}
+.researcher-publications-container .pubItem:hover { background: #f1f5f9; border-left-color: var(--dcn-blue); }
+.researcher-publications-container .title-link,
+.researcher-publications-container .pubItem i a { color: var(--dcn-blue); text-decoration: none; font-weight: 600; }
+.researcher-publications-container .title-link:hover,
+.researcher-publications-container .pubItem i a:hover { text-decoration: underline; color: var(--dcn-accent); }
+.researcher-publications-container .pubItem a { color: var(--dcn-blue); }
+.researcher-publications-container .back-top { display: inline-block; margin-top: 6px; font-size: 0.85rem; color: var(--dcn-subtext); text-decoration: none; }
+.researcher-publications-container .back-top:hover { text-decoration: underline; color: var(--dcn-blue); }
+.researcher-publications-container .pubItem.hidden { display: none !important; }
+.researcher-publications-container footer.pub-footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--dcn-border);
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+.researcher-publications-container footer.pub-footer a { color: var(--dcn-subtext); }
+</style>
 
+<div class="researcher-publications-container" id="pubTop">
+  <div class="header-row">
+    <h2 class="pub-header" id="pub-header">Publications (<span id="pub-count">7</span>)</h2>
+    <input id="pubSearchBox" type="text" placeholder="Search publications... (author, title, year, journal)" />
+  </div>
+
+  <div class="year-nav">Jump to year: <a class="year-link" href="#year-2027">2027</a> • <a class="year-link" href="#year-2026">2026</a> • <a class="year-link" href="#year-2025">2025</a></div>
+  <hr/>
+
+  <span id="year-2027" class="year-heading">2027</span>
+  <ul class="year-list">
+    <li class="pubItem">Hu, W., Li, Z., & Zhang, Y. (2027). <i><a class="title-link" href="https://doi.org/10.48550/arXiv.2609.34168" target="_blank" rel="noopener">Geometric and functional mixing by 2D stationary incompressible flows</a></i>.  (Submitted). <a href="https://doi.org/10.48550/arXiv.2609.34168" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2609.34168</a></li>
+    <li class="pubItem">Li, Z. & Matzakos, N. (2027). <i><a class="title-link" href="https://doi.org/10.48550/arXiv.2608.10738" target="_blank" rel="noopener">Long-Time Trajectory Approximation via SA-NODEs: Model Predictive and Floquet Strategies</a></i>.  (Submitted). <a href="https://doi.org/10.48550/arXiv.2608.10738" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2608.10738</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2026" class="year-heading">2026</span>
+  <ul class="year-list">
+    <li class="pubItem">Hu, W., Li, Z., Zhang, Y., & Zuazua, E. (2026). <i><a class="title-link" href="https://scholar.google.com/scholar?q=Hu%2C%20W.%2C%20Li%2C%20Z.%2C%20Zhang%2C%20Y.%2C%20%26%20Zuazua%2C%20E.%20A%20Structure-Preserving%20Numerical%20Scheme%20for%20Optimal%20Control%20and%20Design%20of%20Mixing%20in%20Incompressible%20Flows" target="_blank" rel="noopener">A Structure-Preserving Numerical Scheme for Optimal Control and Design of Mixing in Incompressible Flows</a></i>.  (Submitted).</li>
+    <li class="pubItem">Li, Z., Liu, K., Song, Y., Yue, H., & Zuazua, E. (2026). <i><a class="title-link" href="https://doi.org/10.1142/S0218202526420054" target="_blank" rel="noopener">Deep Neural ODE Operator Networks for PDEs</a></i>.  Mathematical Models & Methods in Applied Sciences, 36, 1739–1782. <a href="https://doi.org/10.1142/S0218202526420054" target="_blank" rel="noopener">https://doi.org/10.1142/S0218202526420054</a></li>
+    <li class="pubItem">Li, Z. & Zuazua, E. (2026). <i><a class="title-link" href="https://doi.org/10.48550/arXiv.2605.04688" target="_blank" rel="noopener">Hamiltonian Interface Dynamics for Reduced-Order Optimization of Incompressible Mixing</a></i>.  (Submitted). <a href="https://doi.org/10.48550/arXiv.2605.04688" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2605.04688</a></li>
+    <li class="pubItem">Li, Z., Liu, K., Liverani, L., & Zuazua, E. (2026). <i><a class="title-link" href="https://doi.org/10.1137/24M1679690" target="_blank" rel="noopener">Universal Approximation of Dynamical Systems by Semiautonomous Neural ODEs and Applications</a></i>.  SIAM Journal on Numerical Analysis, 64, 193 – 223. <a href="https://doi.org/10.1137/24M1679690" target="_blank" rel="noopener">https://doi.org/10.1137/24M1679690</a></li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <span id="year-2025" class="year-heading">2025</span>
+  <ul class="year-list">
+    <li class="pubItem">Hong, Q., Jia, J., Lee, Y. J., & Li, Z. (2025). <i><a class="title-link" href="https://link.springer.com/article/10.1007/s10915-025-03021-w#Bib1" target="_blank" rel="noopener">Greedy Algorithm for Neural Networks for Indefinite Elliptic Problems</a></i>.  Journal of Scientific Computing.</li>
+  </ul>
+  <p><a class="back-top" href="#pubTop">&#8593; Back to top</a></p>
+
+  <footer class="pub-footer">
+    © 2025–<span id="pubYear"></span> Powered by Darlis Bracho Tudares | <a href="https://darlisbt.github.io/" target="_blank" rel="noopener">darlisbt.github.io</a>
+  </footer>
+</div>
+
+<script>
+(function(){
+  const wrapper = document.querySelector('.researcher-publications-container');
+  if (!wrapper) return;
+  const searchBox = wrapper.querySelector('#pubSearchBox');
+  const pubCountEl = wrapper.querySelector('#pub-count');
+  const yearEl = wrapper.querySelector('#pubYear');
+  const items = wrapper.querySelectorAll('.pubItem');
+
+  // Dynamically set current year in the footer
+  if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+  }
+
+  // Live search and publication count filter
+  if (searchBox && pubCountEl) {
+    searchBox.addEventListener('input', function(e) {
+      const q = e.target.value.toLowerCase().trim();
+      let visible = 0;
+      items.forEach(function(it) {
+        const text = it.textContent.toLowerCase();
+        const show = !q || text.includes(q);
+        it.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      pubCountEl.textContent = visible;
+    });
+  }
+
+  // Smooth scroll for year jump links and back to top
+  wrapper.addEventListener('click', function(ev) {
+    const link = ev.target.closest('.year-link, .back-top');
+    if (!link) return;
+    const targetId = link.getAttribute('href');
+    if (targetId && targetId.startsWith('#')) {
+      const targetEl = wrapper.querySelector(targetId);
+      if (targetEl) {
+        ev.preventDefault();
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  });
+})();
+</script>
