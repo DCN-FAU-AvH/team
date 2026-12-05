@@ -1,0 +1,87 @@
+<div id="dcn-content-wrapper" style="overflow: hidden;font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;"><!-- profile_section: bio -->
+    <p>I am a PhD student at <a href="https://dcn.nat.fau.eu/" target="_blank">FAU DCN-AvH</a>, the Chair for Dynamics, Control, Machine Learning and Numerics – Alexander von Humboldt Professorship under the supervision of Prof. Giovanni Fantuzzi at Friedrich-Alexander-Universität Erlangen-Nürnberg, Bavaria (Germany). <br></p>
+    <p>The PhD is about applying polynomial optimization techniques to PDEs and network dynamics to solve them efficiently.<br></p>
+
+    <p>I completed my Bachelors in Mathematics at Ramakrishna Mission Vivekananda College in Chennai, Tamil Nadu, India. Before joining the team, I received my Masters degree from FAU in Computational and Applied Mathematics and wrote my master thesis on “Sums-of-squares Polyconvexity”, supervised by Prof. Giovanni Fantuzzi, which involved defining a Sums-of-Squares strengthening to polyconvexity to make verifying polyconvexity a tractable problem.<br></p>
+    <p>My research interest lies in PDEs, Optimization and Numerics.<br></p>
+
+    <p style="margin-top: 10px;">• Master Thesis: <a href="https://dcn.nat.fau.eu/wp-content/uploads/FAUDCNAvH_aMurali_masterThesis_2025.pdf" target="_blank">Sums-of-squares Polyconvexity</a> (September 2025) </p>
+
+    <div id="researcher-research"></div><!-- profile_section: research -->
+    &nbsp;
+    <h3 style="color: #04316A; font-weight: 700; letter-spacing: 0.02rem;">Research interests</h3>
+    <p>My research interests include</p>
+    <p>• PDEs, </p>
+    <p>• Optimization,</p>
+    <p>• Numerics</p>
+    
+    <div id="researcher-awards"></div><!-- profile_section: awards -->
+    &nbsp;
+    <!-- <h3 style="color: #04316A; font-weight: 700; letter-spacing: 0.02rem;">Fellowships and Awards</h3> -->
+    <p></p>
+</div>
+
+<style>
+html, body {
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.section-bio-container{
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+
+.section-bio-container a, p a { color: #05316A; text-decoration: underline; margin: 0; font-weight: 600; }
+.section-bio-container a:hover, p a:hover { text-decoration: underline; }
+
+</style>
+<script>
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  var frameId = params.get("frameId");
+
+  function sendHeight() {
+    var wrapper = document.getElementById("dcn-content-wrapper");
+    // Measure the exact height of the content wrapper + body margins
+    var height = wrapper 
+      ? Math.ceil(wrapper.getBoundingClientRect().height) 
+      : Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+
+    if (height > 0) {
+      window.parent.postMessage({ 
+        type: "dcn-resize", 
+        frameId: frameId, 
+        height: height 
+      }, "*");
+    }
+  }
+
+  // Fire at every stage of rendering so nothing gets cropped
+  window.addEventListener("DOMContentLoaded", sendHeight);
+  window.addEventListener("load", sendHeight);
+  window.addEventListener("resize", sendHeight);
+  
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(sendHeight);
+  }
+
+  // Fallback timers for slow network/font rendering
+  setTimeout(sendHeight, 150);
+  setTimeout(sendHeight, 600);
+
+  if (typeof ResizeObserver !== "undefined") {
+    var target = document.getElementById("dcn-content-wrapper") || document.body;
+    new ResizeObserver(sendHeight).observe(target);
+  }
+})();
+</script>
