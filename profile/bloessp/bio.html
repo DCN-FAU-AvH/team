@@ -1,0 +1,90 @@
+<div id="dcn-content-wrapper" style="overflow: hidden;font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;"><!-- profile_section: bio -->
+    <p>I am a PhD student at <a href="https://dcn.nat.fau.eu/" target="_blank">FAU DCN-AvH</a>, the Chair for Dynamics, Control, Machine Learning and Numerics – Alexander von Humboldt Professorship under the supervision of Prof. Hannes Meinlschmidt at Friedrich-Alexander-Universität Erlangen-Nürnberg, Bavaria (Germany).<br></p>
+    <p>The PhD topic is Optimal Control for Renormalized Solutions of Evolution Equations.<br></p>
+
+    <p>Previously, I did my master's in Computational and Applied Mathematics at FAU, with the thesis entitled "FEM Convergence Analysis for Lower Bound Problems in Optimal Cooling", supervised by Prof. Giovanni Fantuzzi, involving a Gamma-convergence analysis of FE discretizations of the lower bound constrained variational problem. Also, I did my Bachelor's in Applied Mathematics at the University of São Paulo (USP) in Brazil.<br></p>
+
+    <p>Besides PDEs and Analysis, I also have some experience with Machine Learning, building supervised models for companies, and I collaborated with FAU's IDEA Lab as a student research assistant.<br></p>
+    <p>My research interests include PDEs, Analysis, Optimization, and AI. <br></p>
+
+    <p style="margin-top: 10px;">• Master Thesis: FEM Convergence Analysis for Lower Bound Problems in Optimal Cooling</p>
+    
+    <div id="researcher-research"></div><!-- profile_section: research -->
+    &nbsp;
+    <h3 style="color: #04316A; font-weight: 700; letter-spacing: 0.02rem;">Research interests</h3>
+    <p>My research interests include</p>
+    <p>• PDEs, </p>
+    <p>• Analysis, </p>
+    <p>• Optimization, </p>
+    <p>• AI</p>
+    
+    <div id="researcher-awards"></div><!-- profile_section: awards -->
+    &nbsp;
+    <!-- <h3 style="color: #04316A; font-weight: 700; letter-spacing: 0.02rem;">Fellowships and Awards</h3> -->
+    <p></p>
+</div>
+
+<style>
+html, body {
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.section-bio-container{
+  --dcn-blue: #05316A;
+  --dcn-blue-hover: #032042;
+  --dcn-accent: #007acc;
+  --dcn-border: #e2e8f0;
+  --dcn-text: #1a202c;
+  --dcn-subtext: #64748b;
+  font-family: system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color: var(--dcn-text);
+  line-height: 1.6;
+}
+
+.section-bio-container a, p a { color: #05316A; text-decoration: underline; margin: 0; font-weight: 600; }
+.section-bio-container a:hover, p a:hover { text-decoration: underline; }
+
+</style>
+<script>
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  var frameId = params.get("frameId");
+
+  function sendHeight() {
+    var wrapper = document.getElementById("dcn-content-wrapper");
+    // Measure the exact height of the content wrapper + body margins
+    var height = wrapper 
+      ? Math.ceil(wrapper.getBoundingClientRect().height) 
+      : Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+
+    if (height > 0) {
+      window.parent.postMessage({ 
+        type: "dcn-resize", 
+        frameId: frameId, 
+        height: height 
+      }, "*");
+    }
+  }
+
+  // Fire at every stage of rendering so nothing gets cropped
+  window.addEventListener("DOMContentLoaded", sendHeight);
+  window.addEventListener("load", sendHeight);
+  window.addEventListener("resize", sendHeight);
+  
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(sendHeight);
+  }
+
+  // Fallback timers for slow network/font rendering
+  setTimeout(sendHeight, 150);
+  setTimeout(sendHeight, 600);
+
+  if (typeof ResizeObserver !== "undefined") {
+    var target = document.getElementById("dcn-content-wrapper") || document.body;
+    new ResizeObserver(sendHeight).observe(target);
+  }
+})();
+</script>
