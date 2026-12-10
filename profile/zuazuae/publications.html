@@ -763,6 +763,34 @@
     yearEl.textContent = new Date().getFullYear();
   }
 
+  // Send iframe resize info ("dcn-resize") to parent webpage when embedded
+  function getFrameId() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const fromQuery = params.get('frameId');
+      if (fromQuery) return fromQuery;
+    } catch (e) {}
+    try {
+      if (window.frameElement && window.frameElement.id) return window.frameElement.id;
+    } catch (e) {}
+    if (window.name) return window.name;
+    return 'publicationsFrame';
+  }
+
+  let lastSentHeight = 0;
+  function sendResize() {
+    if (!window.parent || window.parent === window) return;
+    const height = Math.ceil(wrapper.getBoundingClientRect().height);
+    if (height > 0 && height !== lastSentHeight) {
+      lastSentHeight = height;
+      window.parent.postMessage({
+        type: 'dcn-resize',
+        frameId: getFrameId(),
+        height: height
+      }, '*');
+    }
+  }
+
   // Live search and publication count filter
   if (searchBox && pubCountEl) {
     searchBox.addEventListener('input', function(e) {
@@ -775,10 +803,11 @@
         if (show) visible++;
       });
       pubCountEl.textContent = visible;
+      sendResize();
     });
   }
 
-  // Smooth scroll for year jump links and back to top
+  // Smooth scroll for year jump links and back to top (supports both standalone & iframe embeds)
   wrapper.addEventListener('click', function(ev) {
     const link = ev.target.closest('.year-link, .back-top');
     if (!link) return;
@@ -787,9 +816,27 @@
       const targetEl = wrapper.querySelector(targetId);
       if (targetEl) {
         ev.preventDefault();
+        if (window.parent && window.parent !== window) {
+          const offsetTop = targetId === '#pubTop'
+            ? 0
+            : Math.max(0, Math.round(targetEl.getBoundingClientRect().top));
+          window.parent.postMessage({
+            type: 'dcn-scroll',
+            frameId: getFrameId(),
+            targetId: targetId,
+            offsetTop: offsetTop
+          }, '*');
+        }
         targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     }
   });
+
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(sendResize).observe(wrapper);
+  }
+  window.addEventListener('load', sendResize);
+  window.addEventListener('resize', sendResize);
+  sendResize();
 })();
 </script>
