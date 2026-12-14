@@ -1,0 +1,18 @@
+# Default owner for global scripts, workflows, and overall repository structure
+* @darlisbt
+
+# profile folder ownership (restricts approval to each profile owner)
+/profile/bloessp/       @pedroblossbraga
+/profile/brachotd/      @darlisbt
+/profile/denittin/      @darlisbt
+/profile/fantuzzig/     @giofantuzzi
+/profile/fernandezd/    @danielfdzm
+/profile/gugatm/        @gugat-martin
+/profile/kinrak/        @KushKinra
+/profile/langec/        @chriLange
+/profile/liz/           @DavidLiJLU
+/profile/lopezd/        @dani2442
+/profile/meinlschmidth/ @hannesmeinlschmidt
+/profile/muralia/       @darlisbt
+/profile/wieczorekm/    @darlisbt
+/profile/zuazuae/       @darlisbt
